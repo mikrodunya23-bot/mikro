@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Series,Inter,52,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,6,0,8,40,40,250,1
+Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
+Style: Sub,Inter,80,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,360,1
+Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
+Style: Next,Inter,58,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,16,0,8,80,80,535,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:20.80,Series,,0,0,0,,SAME DAY, THREE HEART ATTACKS!
+Dialogue: 0,0:00:00.00,0:01:20.80,Sub,,0,0,0,,THE COFFEE CRASH
+Dialogue: 1,0:00:01.60,0:00:03.49,Cap,,0,0,0,,This is Max. And today,
+Dialogue: 1,0:00:03.34,0:00:06.83,Cap,,0,0,0,,his heart is going to freak out three times!
+Dialogue: 1,0:00:06.88,0:00:09.54,Cap,,0,0,0,,Once from love… once from fear…
+Dialogue: 1,0:00:09.39,0:00:10.68,Cap,,0,0,0,,and once from—
+Dialogue: 1,0:00:12.37,0:00:13.95,Cap,,0,0,0,,But here's a secret:
+Dialogue: 1,0:00:13.80,0:00:17.03,Cap,,0,0,0,,none of these attacks started in his heart.
+Dialogue: 1,0:00:17.08,0:00:19.42,Cap,,0,0,0,,The real culprit is right here!
+Dialogue: 1,0:00:24.67,0:00:25.72,Cap,,0,0,0,,{\c&H00B39DFF&}Jasmine: {\c&H00FFFFFF&}Whoa, careful!
+Dialogue: 1,0:00:25.57,0:00:27.72,Cap,,0,0,0,,Your coffee almost went flying!
+Dialogue: 1,0:00:27.89,0:00:33.42,Cap,,0,0,0,,{\c&H005CE4FF&}Max: {\c&H00FFFFFF&}I… uh… thanks… coffee… I mean… HI!
+Dialogue: 1,0:00:33.59,0:00:34.66,Cap,,0,0,0,,And there it is!
+Dialogue: 1,0:00:34.51,0:00:37.08,Cap,,0,0,0,,Max's brain is throwing a party right now.
+Dialogue: 1,0:00:36.93,0:00:38.01,Cap,,0,0,0,,Let's go inside!
+Dialogue: 1,0:00:39.67,0:00:41.03,Cap,,0,0,0,,This is the VTA,
+Dialogue: 1,0:00:40.88,0:00:43.30,Cap,,0,0,0,,your brain's dopamine factory.
+Dialogue: 1,0:00:43.15,0:00:45.27,Cap,,0,0,0,,The second he saw Jasmine,
+Dialogue: 1,0:00:45.12,0:00:46.64,Cap,,0,0,0,,the shift started!
+Dialogue: 1,0:00:46.69,0:00:49.37,Cap,,0,0,0,,Dopamine shoots into the gap between nerve cells,
+Dialogue: 1,0:00:49.22,0:00:51.90,Cap,,0,0,0,,carrying one simple message to the reward center:
+Dialogue: 1,0:00:52.27,0:00:53.91,Cap,,0,0,0,,I WANT THAT AGAIN!
+Dialogue: 1,0:00:54.08,0:00:55.78,Cap,,0,0,0,,But here's the thing:
+Dialogue: 1,0:00:55.63,0:00:58.52,Cap,,0,0,0,,dopamine isn't a "happiness hormone."
+Dialogue: 1,0:00:58.37,0:01:00.51,Cap,,0,0,0,,It's a motivation molecule.
+Dialogue: 1,0:01:00.36,0:01:02.51,Cap,,0,0,0,,It doesn't say "I'm happy"…
+Dialogue: 1,0:01:02.36,0:01:03.99,Cap,,0,0,0,,it says "Go get it!"
+Dialogue: 1,0:01:04.04,0:01:08.77,Cap,,0,0,0,,Scientists put people who had just fallen in love into brain scanners.
+Dialogue: 1,0:01:08.62,0:01:11.19,Cap,,0,0,0,,When they saw a photo of their crush,
+Dialogue: 1,0:01:11.04,0:01:12.95,Cap,,0,0,0,,what lit up? Not the heart…
+Dialogue: 1,0:01:12.80,0:01:14.65,Cap,,0,0,0,,this exact reward circuit!
+Dialogue: 1,0:01:14.50,0:01:17.47,Cap,,0,0,0,,The same one that fires for delicious food,
+Dialogue: 1,0:01:17.32,0:01:18.71,Cap,,0,0,0,,for scoring a goal,
+Dialogue: 1,0:01:18.56,0:01:20.35,Cap,,0,0,0,,even for addictive drugs.
+Dialogue: 2,0:01:17.80,0:01:20.80,Next,,0,0,0,,{\fad(200,0)}FOLLOW FOR MORE!  ▶
