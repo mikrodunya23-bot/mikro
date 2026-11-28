@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Series,Inter,58,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,6,0,8,40,40,250,1
+Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
+Style: Sub,Inter,74,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,420,1
+Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
+Style: Next,Inter,58,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,16,0,8,80,80,535,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:36.87,Series,,0,0,0,,AYNI GÜN, ÜÇ KALP KRİZİ!
+Dialogue: 0,0:00:00.00,0:00:36.87,Part,,0,0,0,,BÖLÜM 5/6
+Dialogue: 0,0:00:00.00,0:00:36.87,Sub,,0,0,0,,KISKANÇLIK VE KIRIK KALP
+Dialogue: 1,0:00:01.60,0:00:02.59,Cap,,0,0,0,,{\c&H005CE4FF&}Miraç: {\c&H00FFFFFF&}O da kim?!
+Dialogue: 1,0:00:02.76,0:00:05.04,Cap,,0,0,0,,Oksitosinin karanlık tarafıyla tanış!
+Dialogue: 1,0:00:04.89,0:00:07.81,Cap,,0,0,0,,"Biz" dediklerimize bağlanmamızı güçlendirirken,
+Dialogue: 1,0:00:07.66,0:00:09.66,Cap,,0,0,0,,yabancılara karşı daha temkinli…
+Dialogue: 1,0:00:09.51,0:00:11.04,Cap,,0,0,0,,hatta kıskanç yapabilir.
+Dialogue: 1,0:00:11.69,0:00:13.30,Cap,,0,0,0,,İşte aşkın acı tarafı.
+Dialogue: 1,0:00:13.15,0:00:17.69,Cap,,0,0,0,,Reddedildiğini düşünen beyinde ödül sistemi hâlâ o kişiyi istiyor,
+Dialogue: 1,0:00:17.54,0:00:20.09,Cap,,0,0,0,,tıpkı bağımlılıktaki yoksunluk gibi.
+Dialogue: 1,0:00:20.14,0:00:21.46,Cap,,0,0,0,,Üstelik reddedilme,
+Dialogue: 1,0:00:21.31,0:00:25.58,Cap,,0,0,0,,fiziksel acıyla ilgili bölgelerin bazılarını da harekete geçiriyor!
+Dialogue: 1,0:00:25.43,0:00:28.41,Cap,,0,0,0,,Yani "Canım yanıyor" derken mecaz yapmıyorsun.
+Dialogue: 1,0:00:28.46,0:00:33.82,Cap,,0,0,0,,Hatta çok yoğun bir şokta stres hormonları kalp kasını geçici olarak zayıflatabilir.
+Dialogue: 1,0:00:33.67,0:00:36.61,Cap,,0,0,0,,Tıpta adı gerçekten de "kırık kalp sendromu".
+Dialogue: 2,0:00:34.67,0:00:36.87,Next,,0,0,0,,{\fad(200,0)}DEVAMI BÖLÜM 6'DE  ▶

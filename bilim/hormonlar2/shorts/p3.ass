@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Series,Inter,58,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,6,0,8,40,40,250,1
+Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
+Style: Sub,Inter,74,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,420,1
+Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
+Style: Next,Inter,58,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,16,0,8,80,80,535,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:10.77,Series,,0,0,0,,AYNI GÜN, ÜÇ KALP KRİZİ!
+Dialogue: 0,0:00:00.00,0:01:10.77,Part,,0,0,0,,BÖLÜM 3/6
+Dialogue: 0,0:00:00.00,0:01:10.77,Sub,,0,0,0,,ADRENALİN ROLLER COASTER'I
+Dialogue: 1,0:00:00.50,0:00:02.44,Cap,,0,0,0,,Sinyal omurilikten aşağı fırlıyor,
+Dialogue: 1,0:00:02.29,0:00:04.97,Cap,,0,0,0,,böbreklerin üstündeki küçük bezlere ulaşıyor ve—
+Dialogue: 1,0:00:05.22,0:00:06.50,Cap,,0,0,0,,ADRENALİN!
+Dialogue: 1,0:00:06.85,0:00:08.14,Cap,,0,0,0,,Kalp gaza basıyor!
+Dialogue: 1,0:00:07.99,0:00:09.33,Cap,,0,0,0,,Nefes derinleşiyor!
+Dialogue: 1,0:00:09.18,0:00:10.72,Cap,,0,0,0,,Göz bebekleri büyüyor!
+Dialogue: 1,0:00:10.57,0:00:12.74,Cap,,0,0,0,,Karaciğer kana şeker pompalıyor,
+Dialogue: 1,0:00:12.59,0:00:14.19,Cap,,0,0,0,,kaslar yakıtını alıyor!
+Dialogue: 1,0:00:14.24,0:00:16.30,Cap,,0,0,0,,Mide mi? "Sonra bakarız."
+Dialogue: 1,0:00:16.15,0:00:17.99,Cap,,0,0,0,,Kan bacaklara gidiyor.
+Dialogue: 1,0:00:18.04,0:00:20.58,Cap,,0,0,0,,Vücudun artık tek bir sorusu var:
+Dialogue: 1,0:00:20.43,0:00:21.88,Cap,,0,0,0,,SAVAŞ MI… KAÇ MI?!
+Dialogue: 1,0:00:24.75,0:00:26.19,Cap,,0,0,0,,{\c&H00B39DFF&}Yasemin: {\c&H00FFFFFF&}Bu arada ben korkmadım.
+Dialogue: 1,0:00:26.36,0:00:27.48,Cap,,0,0,0,,Tabii, Yasemin.
+Dialogue: 1,0:00:27.33,0:00:29.15,Cap,,0,0,0,,Ama ellerin hâlâ titriyor.
+Dialogue: 1,0:00:29.20,0:00:32.57,Cap,,0,0,0,,Çünkü adrenalin bir kere kana karışınca hemen gitmez.
+Dialogue: 1,0:00:32.42,0:00:38.21,Cap,,0,0,0,,Arkasından daha yavaş çalışan kortizol gelir ve vücudun sakinleşmesi birkaç dakika sürebilir.
+Dialogue: 1,0:00:38.26,0:00:40.01,Cap,,0,0,0,,Beyin "Yanlış alarm" der.
+Dialogue: 1,0:00:39.86,0:00:41.53,Cap,,0,0,0,,Vücut "Emin misin?" der.
+Dialogue: 1,0:00:43.50,0:00:46.81,Cap,,0,0,0,,{\c&H005CE4FF&}Miraç: {\c&H00FFFFFF&}Kalbim neden bu kadar hızlı atıyor?
+Dialogue: 1,0:00:46.66,0:00:50.24,Cap,,0,0,0,,Galiba ben Yasemin'e gerçekten âşığım!
+Dialogue: 1,0:00:50.41,0:00:50.92,Cap,,0,0,0,,Miraç,
+Dialogue: 1,0:00:50.77,0:00:52.64,Cap,,0,0,0,,o çarpıntının yarısı kediden!
+Dialogue: 1,0:00:52.69,0:00:55.56,Cap,,0,0,0,,Ama beyin bazen bunu gerçekten karıştırır.
+Dialogue: 1,0:00:55.91,0:00:57.06,Cap,,0,0,0,,Ünlü bir deneyde,
+Dialogue: 1,0:00:56.91,0:01:00.19,Cap,,0,0,0,,sallanan yüksek bir köprüde biriyle tanışan erkekler,
+Dialogue: 1,0:01:00.04,0:01:02.44,Cap,,0,0,0,,o kişiyi sonradan çok daha sık aramış.
+Dialogue: 1,0:01:02.29,0:01:04.09,Cap,,0,0,0,,Korkunun yarattığı çarpıntı…
+Dialogue: 1,0:01:03.94,0:01:05.45,Cap,,0,0,0,,çekim gibi hissedilmiş!
+Dialogue: 1,0:01:05.50,0:01:07.54,Cap,,0,0,0,,Yani ilk buluşma tavsiyesi:
+Dialogue: 1,0:01:07.39,0:01:09.91,Cap,,0,0,0,,lunapark. Romantik restoran değil.
+Dialogue: 2,0:01:08.57,0:01:10.77,Next,,0,0,0,,{\fad(200,0)}DEVAMI BÖLÜM 4'DE  ▶

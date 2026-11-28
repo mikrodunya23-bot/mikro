@@ -10,7 +10,7 @@ Style: Series,Inter,58,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,
 Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
 Style: Sub,Inter,74,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,420,1
 Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
-Style: Next,Inter,64,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,18,0,2,80,80,170,1
+Style: Next,Inter,58,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,16,0,8,80,80,535,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -25,8 +25,10 @@ Dialogue: 1,0:00:10.80,0:00:15.75,Cap,,0,0,0,,Oksitosin doğruca az önce ortal�
 Dialogue: 1,0:00:15.60,0:00:16.91,Cap,,0,0,0,,ve sesini kısıyor!
 Dialogue: 1,0:00:16.76,0:00:18.77,Cap,,0,0,0,,Stres hormonları frenleniyor,
 Dialogue: 1,0:00:18.62,0:00:20.88,Cap,,0,0,0,,kalp yavaşlıyor, nefes düzeliyor.
-Dialogue: 1,0:00:21.23,0:00:24.42,Cap,,0,0,0,,Beynin mesajı tek kelime: Güvendesin.
-Dialogue: 1,0:00:25.27,0:00:28.15,Cap,,0,0,0,,Peki neden Yasemin? Neden başkası değil?
+Dialogue: 1,0:00:21.23,0:00:23.49,Cap,,0,0,0,,Beynin mesajı tek kelime:
+Dialogue: 1,0:00:23.34,0:00:24.42,Cap,,0,0,0,,Güvendesin.
+Dialogue: 1,0:00:25.27,0:00:26.75,Cap,,0,0,0,,Peki neden Yasemin?
+Dialogue: 1,0:00:26.60,0:00:28.15,Cap,,0,0,0,,Neden başkası değil?
 Dialogue: 1,0:00:28.32,0:00:29.51,Cap,,0,0,0,,İpucu: koku! Koku,
 Dialogue: 1,0:00:29.36,0:00:32.97,Cap,,0,0,0,,beynin duygu ve hafıza merkezlerine en doğrudan ulaşan duyu.
 Dialogue: 1,0:00:32.82,0:00:39.14,Cap,,0,0,0,,Bazı araştırmalara göre bağışıklık genleri bizden farklı olan kişilerin kokusunu daha çekici bulabiliyoruz.

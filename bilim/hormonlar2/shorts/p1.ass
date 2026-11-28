@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Series,Inter,58,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,6,0,8,40,40,250,1
+Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
+Style: Sub,Inter,74,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,420,1
+Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
+Style: Next,Inter,58,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,16,0,8,80,80,535,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:13.33,Series,,0,0,0,,AYNI GÜN, ÜÇ KALP KRİZİ!
+Dialogue: 0,0:00:00.00,0:01:13.33,Part,,0,0,0,,BÖLÜM 1/6
+Dialogue: 0,0:00:00.00,0:01:13.33,Sub,,0,0,0,,KAHVE ÇARPIŞMASI
+Dialogue: 1,0:00:01.60,0:00:02.56,Cap,,0,0,0,,Bu Miraç.
+Dialogue: 1,0:00:02.41,0:00:05.89,Cap,,0,0,0,,Ve bugün kalbi tam üç kez çıldıracak!
+Dialogue: 1,0:00:05.94,0:00:08.72,Cap,,0,0,0,,Bir kez aşktan… bir kez korkudan…
+Dialogue: 1,0:00:08.57,0:00:09.59,Cap,,0,0,0,,bir kez de—
+Dialogue: 1,0:00:11.28,0:00:13.26,Cap,,0,0,0,,Ama sana bir sır vereyim:
+Dialogue: 1,0:00:13.11,0:00:16.12,Cap,,0,0,0,,bu krizlerin hiçbirini kalp başlatmadı.
+Dialogue: 1,0:00:16.17,0:00:18.37,Cap,,0,0,0,,Asıl suçlu burada!
+Dialogue: 1,0:00:23.63,0:00:25.27,Cap,,0,0,0,,{\c&H00B39DFF&}Yasemin: {\c&H00FFFFFF&}Dikkat et, kahven uçuyordu!
+Dialogue: 1,0:00:25.44,0:00:30.23,Cap,,0,0,0,,{\c&H005CE4FF&}Miraç: {\c&H00FFFFFF&}Ben… şey… teşekkür… kahve… yani…
+Dialogue: 1,0:00:30.08,0:00:31.39,Cap,,0,0,0,,MERHABA!
+Dialogue: 1,0:00:31.56,0:00:32.73,Cap,,0,0,0,,Ve işte başladı!
+Dialogue: 1,0:00:32.58,0:00:35.16,Cap,,0,0,0,,Miraç'ın beyninde şu an bir parti var.
+Dialogue: 1,0:00:35.01,0:00:36.37,Cap,,0,0,0,,Gel, içeri girelim!
+Dialogue: 1,0:00:38.03,0:00:39.00,Cap,,0,0,0,,Burası VTA:
+Dialogue: 1,0:00:38.85,0:00:40.84,Cap,,0,0,0,,beynin dopamin fabrikası.
+Dialogue: 1,0:00:40.69,0:00:43.87,Cap,,0,0,0,,Yasemin'i gördüğü saniye vardiya başladı!
+Dialogue: 1,0:00:43.92,0:00:49.30,Cap,,0,0,0,,Dopamin sinir hücrelerinin arasındaki boşluğa fırlıyor ve ödül merkezine tek bir mesaj taşıyor:
+Dialogue: 1,0:00:49.67,0:00:51.54,Cap,,0,0,0,,BUNU YİNE İSTİYORUM!
+Dialogue: 1,0:00:51.71,0:00:52.56,Cap,,0,0,0,,Ama dikkat:
+Dialogue: 1,0:00:52.41,0:00:54.65,Cap,,0,0,0,,dopamin "mutluluk hormonu" değil.
+Dialogue: 1,0:00:54.50,0:00:56.29,Cap,,0,0,0,,O bir motivasyon molekülü.
+Dialogue: 1,0:00:56.14,0:00:58.38,Cap,,0,0,0,,"Mutluyum" demez… "Peşinden git!"
+Dialogue: 1,0:00:58.23,0:00:58.63,Cap,,0,0,0,,der.
+Dialogue: 1,0:00:58.68,0:01:02.66,Cap,,0,0,0,,Bilim insanları yeni âşık olan insanları beyin tarayıcısına sokmuş.
+Dialogue: 1,0:01:02.51,0:01:05.58,Cap,,0,0,0,,Sevdikleri kişinin fotoğrafını görünce ne parlamış?
+Dialogue: 1,0:01:05.43,0:01:06.21,Cap,,0,0,0,,Kalp değil…
+Dialogue: 1,0:01:06.06,0:01:07.52,Cap,,0,0,0,,tam da bu ödül devresi!
+Dialogue: 1,0:01:07.37,0:01:09.35,Cap,,0,0,0,,Lezzetli bir yemekte, bir golde,
+Dialogue: 1,0:01:09.20,0:01:12.89,Cap,,0,0,0,,hatta bağımlılık yapan maddelerde çalışan devrenin ta kendisi.
+Dialogue: 2,0:01:11.13,0:01:13.33,Next,,0,0,0,,{\fad(200,0)}DEVAMI BÖLÜM 2'DE  ▶

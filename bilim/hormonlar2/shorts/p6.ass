@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Series,Inter,58,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,6,0,8,40,40,250,1
+Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
+Style: Sub,Inter,74,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,420,1
+Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
+Style: Next,Inter,58,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,16,0,8,80,80,535,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:48.37,Series,,0,0,0,,AYNI GÜN, ÜÇ KALP KRİZİ!
+Dialogue: 0,0:00:00.00,0:00:48.37,Part,,0,0,0,,BÖLÜM 6/6
+Dialogue: 0,0:00:00.00,0:00:48.37,Sub,,0,0,0,,KUZEN SÜRPRİZİ! (FİNAL)
+Dialogue: 1,0:00:01.31,0:00:03.19,Cap,,0,0,0,,{\c&H00B39DFF&}Yasemin: {\c&H00FFFFFF&}Telefonum öldü!
+Dialogue: 1,0:00:03.04,0:00:05.72,Cap,,0,0,0,,Bu arada tanıştırayım:
+Dialogue: 1,0:00:05.57,0:00:07.33,Cap,,0,0,0,,kuzenim Numan.
+Dialogue: 1,0:00:07.50,0:00:09.69,Cap,,0,0,0,,{\c&H005CE4FF&}Miraç: {\c&H00FFFFFF&}Kuzen! Tabii ya, kuzen!
+Dialogue: 1,0:00:09.54,0:00:10.92,Cap,,0,0,0,,Merhaba Numan!
+Dialogue: 1,0:00:11.09,0:00:13.97,Cap,,0,0,0,,Ve beyindeki bütün ışıklar yeniden yanıyor:
+Dialogue: 1,0:00:13.82,0:00:15.18,Cap,,0,0,0,,dopamin, oksitosin…
+Dialogue: 1,0:00:15.03,0:00:16.19,Cap,,0,0,0,,hepsi aynı anda!
+Dialogue: 1,0:00:17.43,0:00:18.72,Cap,,0,0,0,,Toparlıyorum!
+Dialogue: 1,0:00:18.77,0:00:20.27,Cap,,0,0,0,,Dopamin: "İstiyorum!"
+Dialogue: 1,0:00:20.12,0:00:21.74,Cap,,0,0,0,,Seni peşinden koşturur.
+Dialogue: 1,0:00:21.79,0:00:23.33,Cap,,0,0,0,,Adrenalin: "Hazır ol!"
+Dialogue: 1,0:00:23.18,0:00:25.47,Cap,,0,0,0,,Seni tehlikeye karşı uyanık tutar.
+Dialogue: 1,0:00:25.32,0:00:26.92,Cap,,0,0,0,,Bazen de aşkla karışır.
+Dialogue: 1,0:00:26.97,0:00:28.80,Cap,,0,0,0,,Oksitosin: "Güvendesin."
+Dialogue: 1,0:00:28.65,0:00:30.54,Cap,,0,0,0,,Seni sevdiklerine bağlar.
+Dialogue: 1,0:00:30.59,0:00:32.26,Cap,,0,0,0,,Aşk, korku, heyecan…
+Dialogue: 1,0:00:32.11,0:00:33.71,Cap,,0,0,0,,Hepsi kalpte değil,
+Dialogue: 1,0:00:33.56,0:00:36.37,Cap,,0,0,0,,beyninde yazılı muhteşem bir kimya!
+Dialogue: 1,0:00:36.42,0:00:40.25,Cap,,0,0,0,,Peki senin kalbin en son ne zaman üçüne birden yakalandı?
+Dialogue: 1,0:00:40.10,0:00:41.15,Cap,,0,0,0,,Yorumlara yaz!
+Dialogue: 1,0:00:42.84,0:00:44.91,Cap,,0,0,0,,Mikro Dünya'ya abone olmayı unutma!
+Dialogue: 2,0:00:44.87,0:00:48.37,Next,,0,0,0,,{\fad(200,0)}ABONE OL, KAÇIRMA!
