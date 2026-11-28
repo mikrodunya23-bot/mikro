@@ -138,7 +138,7 @@ const CAPS = [];
   });
   function wrap(s) { if (s.length <= 48) return s; const mid = s.length / 2; let best = -1; for (let i = 0; i < s.length; i++) if (s[i] === ' ' && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i; return s.slice(0, best) + '\n' + s.slice(best + 1); }
 })();
-let capsOn = true;
+let capsOn = new URLSearchParams(location.search).get('caps') !== '0';
 function captionAt(t) { let s = ''; if (capsOn) for (const c of CAPS) if (t >= c.t0 && t < c.t1) s = c.text; if (capEl.textContent !== s) capEl.textContent = s; }
 
 // ---- HUD: clock (top-left) and heart-rate counter (top-right) ----

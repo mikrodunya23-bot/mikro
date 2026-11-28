@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Series,Inter,58,&H005CE4FF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,6,0,8,40,40,250,1
+Style: Part,Inter,50,&H00FFFFFF,&H000000FF,&H00200A1E,&H00000000,-1,0,0,0,100,100,2,0,1,5,0,8,40,40,340,1
+Style: Sub,Inter,74,&H00924FFF,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1,0,1,6,0,8,40,40,420,1
+Style: Cap,Inter,70,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,8,60,60,1330,1
+Style: Next,Inter,64,&H00FFFFFF,&H000000FF,&H00924FFF,&H00924FFF,-1,0,0,0,100,100,1,0,3,18,0,2,80,80,170,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:48.43,Series,,0,0,0,,AYNI GÜN, ÜÇ KALP KRİZİ!
+Dialogue: 0,0:00:00.00,0:00:48.43,Part,,0,0,0,,BÖLÜM 4/6
+Dialogue: 0,0:00:00.00,0:00:48.43,Sub,,0,0,0,,SARILMANIN SIRRI
+Dialogue: 1,0:00:01.20,0:00:03.81,Cap,,0,0,0,,Ve şimdi sihirli an: sarılma!
+Dialogue: 1,0:00:04.46,0:00:07.52,Cap,,0,0,0,,Deri altındaki minik algılayıcılar beyne haber yolluyor.
+Dialogue: 1,0:00:07.37,0:00:08.88,Cap,,0,0,0,,Hipotalamus cevap veriyor,
+Dialogue: 1,0:00:08.73,0:00:10.75,Cap,,0,0,0,,hipofiz bezi kana oksitosin salıyor.
+Dialogue: 1,0:00:10.80,0:00:15.75,Cap,,0,0,0,,Oksitosin doğruca az önce ortalığı birbirine katan alarm merkezine gidiyor…
+Dialogue: 1,0:00:15.60,0:00:16.91,Cap,,0,0,0,,ve sesini kısıyor!
+Dialogue: 1,0:00:16.76,0:00:18.77,Cap,,0,0,0,,Stres hormonları frenleniyor,
+Dialogue: 1,0:00:18.62,0:00:20.88,Cap,,0,0,0,,kalp yavaşlıyor, nefes düzeliyor.
+Dialogue: 1,0:00:21.23,0:00:24.42,Cap,,0,0,0,,Beynin mesajı tek kelime: Güvendesin.
+Dialogue: 1,0:00:25.27,0:00:28.15,Cap,,0,0,0,,Peki neden Yasemin? Neden başkası değil?
+Dialogue: 1,0:00:28.32,0:00:29.51,Cap,,0,0,0,,İpucu: koku! Koku,
+Dialogue: 1,0:00:29.36,0:00:32.97,Cap,,0,0,0,,beynin duygu ve hafıza merkezlerine en doğrudan ulaşan duyu.
+Dialogue: 1,0:00:32.82,0:00:39.14,Cap,,0,0,0,,Bazı araştırmalara göre bağışıklık genleri bizden farklı olan kişilerin kokusunu daha çekici bulabiliyoruz.
+Dialogue: 1,0:00:39.19,0:00:42.79,Cap,,0,0,0,,Yani "kimyamız tuttu" sözünde bir parça gerçek olabilir!
+Dialogue: 1,0:00:42.64,0:00:47.79,Cap,,0,0,0,,Sevilen birinin sesi ve uzun bir göz teması da oksitosini harekete geçirebiliyor.
+Dialogue: 2,0:00:46.23,0:00:48.43,Next,,0,0,0,,{\fad(200,0)}DEVAMI BÖLÜM 5'DE  ▶
