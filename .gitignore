@@ -1,4 +1,6 @@
-bolumler/*/video/goruntu.mp4
+bolumler/*/video/goruntu*.mp4
 bolumler/*/video/test_*.png
 bolumler/*/ses/islenmis/
+bolumler/*/ses/v2/islenmis/
+bolumler/*/ses/v2/kirpik/
 __pycache__/

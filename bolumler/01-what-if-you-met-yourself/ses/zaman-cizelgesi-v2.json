@@ -1,0 +1,189 @@
+{
+ "total": 61.61,
+ "segments": [
+  {
+   "id": "01",
+   "who": "nar",
+   "text": "Imagine walking down an empty street...",
+   "start": 0.7,
+   "end": 2.997,
+   "file": "v2/islenmis/01.wav"
+  },
+  {
+   "id": "02",
+   "who": "nar",
+   "text": "And suddenly, you see someone who looks exactly like you.",
+   "start": 3.197,
+   "end": 7.528,
+   "file": "v2/islenmis/02.wav"
+  },
+  {
+   "id": "03",
+   "who": "nar",
+   "text": "Same face. Same voice. Same everything.",
+   "start": 7.628,
+   "end": 12.139,
+   "file": "v2/islenmis/03.wav"
+  },
+  {
+   "id": "04",
+   "who": "nar",
+   "text": "You stop. He stops.",
+   "start": 12.289,
+   "end": 15.365,
+   "file": "v2/islenmis/04.wav"
+  },
+  {
+   "id": "05",
+   "who": "nar",
+   "text": "You raise your right hand...",
+   "start": 15.665,
+   "end": 18.116,
+   "file": "v2/islenmis/05.wav"
+  },
+  {
+   "id": "06",
+   "who": "nar",
+   "text": "He raises his left.",
+   "start": 18.616,
+   "end": 20.098,
+   "file": "v2/islenmis/06.wav"
+  },
+  {
+   "id": "07",
+   "who": "nar",
+   "text": "Then he smiles. And says...",
+   "start": 20.698,
+   "end": 22.961,
+   "file": "v2/islenmis/07.wav"
+  },
+  {
+   "id": "08",
+   "who": "twin",
+   "text": "You're not supposed to be here.",
+   "start": 23.011,
+   "end": 24.818,
+   "file": "v2/islenmis/08.wav"
+  },
+  {
+   "id": "09",
+   "who": "main",
+   "text": "Who are you?",
+   "start": 25.068,
+   "end": 26.31,
+   "file": "v2/islenmis/09.wav"
+  },
+  {
+   "id": "10",
+   "who": "nar",
+   "text": "He looks terrified.",
+   "start": 26.36,
+   "end": 28.407,
+   "file": "v2/islenmis/10.wav"
+  },
+  {
+   "id": "11",
+   "who": "twin",
+   "text": "I'm you. From tomorrow.",
+   "start": 28.457,
+   "end": 31.28,
+   "file": "v2/islenmis/11.wav"
+  },
+  {
+   "id": "12",
+   "who": "nar",
+   "text": "You laugh.",
+   "start": 31.48,
+   "end": 32.695,
+   "file": "v2/islenmis/12.wav"
+  },
+  {
+   "id": "13",
+   "who": "nar",
+   "text": "Until he whispers...",
+   "start": 32.895,
+   "end": 34.367,
+   "file": "v2/islenmis/13.wav"
+  },
+  {
+   "id": "14",
+   "who": "whisper",
+   "text": "Listen carefully. Tomorrow, you'll wake up in your bed...",
+   "start": 34.467,
+   "end": 38.014,
+   "file": "v2/islenmis/14.wav"
+  },
+  {
+   "id": "15",
+   "who": "whisper",
+   "text": "But everyone you love will think you're a stranger.",
+   "start": 38.164,
+   "end": 42.286,
+   "file": "v2/islenmis/15.wav"
+  },
+  {
+   "id": "16",
+   "who": "nar",
+   "text": "Suddenly, your phone rings.",
+   "start": 43.786,
+   "end": 45.874,
+   "file": "v2/islenmis/16.wav"
+  },
+  {
+   "id": "17",
+   "who": "nar",
+   "text": "It's your own number.",
+   "start": 45.974,
+   "end": 47.485,
+   "file": "v2/islenmis/17.wav"
+  },
+  {
+   "id": "18",
+   "who": "nar",
+   "text": "You answer. And hear your own voice saying...",
+   "start": 47.585,
+   "end": 50.549,
+   "file": "v2/islenmis/18.wav"
+  },
+  {
+   "id": "19",
+   "who": "phone",
+   "text": "Don't trust the person standing in front of you.",
+   "start": 50.599,
+   "end": 52.708,
+   "file": "v2/islenmis/19.wav"
+  },
+  {
+   "id": "20",
+   "who": "nar",
+   "text": "You slowly look up.",
+   "start": 53.058,
+   "end": 54.741,
+   "file": "v2/islenmis/20.wav"
+  },
+  {
+   "id": "21",
+   "who": "nar",
+   "text": "But the street is empty.",
+   "start": 54.891,
+   "end": 56.493,
+   "file": "v2/islenmis/21.wav"
+  },
+  {
+   "id": "22",
+   "who": "nar",
+   "text": "And your reflection...",
+   "start": 56.793,
+   "end": 58.365,
+   "file": "v2/islenmis/22.wav"
+  },
+  {
+   "id": "23",
+   "who": "nar",
+   "text": "is still smiling.",
+   "start": 58.815,
+   "end": 60.409,
+   "file": "v2/islenmis/23.wav"
+  }
+ ]
+}
