@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Bangers"; src: url("../assets/fonts/bangers-latin.woff2"); }
+@font-face { font-family: "Bangers"; src: url("../assets/fonts/bangers-latin-ext.woff2"); unicode-range: U+0100-024F; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #5b2a9e; font-family: "Bangers", sans-serif; }
+#art { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+.abs { position: absolute; left: 120px; width: 840px; text-align: center; }
+.sunar { top: 235px; color: #fff; font-size: 40px; letter-spacing: 9px; }
+.sunar b { color: #ffe14a; font-weight: normal; }
+.t1 { top: 318px; color: #ffe14a; font-size: 128px; line-height: 1.05; -webkit-text-stroke: 10px #16121c; paint-order: stroke fill; text-shadow: 12px 12px 0 #ff3d8b; letter-spacing: 6px; }
+.t2 { top: 440px; color: #3de0d0; font-size: 158px; line-height: 1.05; -webkit-text-stroke: 10px #16121c; paint-order: stroke fill; text-shadow: 12px 12px 0 #ff3d8b; letter-spacing: 6px; }
+.full { top: 640px; }
+.full span { display: inline-block; background: #fff; color: #16121c; border: 7px solid #16121c; padding: 10px 34px 4px; font-size: 72px; letter-spacing: 5px; box-shadow: 10px 10px 0 #3de0d0; transform: rotate(-2deg); }
+.yt { position: absolute; left: 190px; top: 780px; width: 700px; height: 200px; }
+.live { top: 1000px; }
+.live span { display: inline-block; background: #ffe14a; color: #16121c; border: 7px solid #16121c; padding: 8px 40px 2px; font-size: 96px; letter-spacing: 6px; box-shadow: 10px 10px 0 #ff3d8b; transform: rotate(1.5deg); }
+.hint { top: 1150px; }
+.hint span { display: inline-block; color: #fff; font-size: 52px; letter-spacing: 3px; -webkit-text-stroke: 6px #16121c; paint-order: stroke fill; }
+.hint b { color: #ffe14a; font-weight: normal; }
+.go { top: 1150px; }
+.go span { display: inline-block; background: #16121c; color: #3de0d0; border: 6px solid #3de0d0; padding: 14px 30px 8px; font-size: 54px; line-height: 1.1; letter-spacing: 3px; box-shadow: 10px 10px 0 #ff3d8b; }
+</style></head>
+<body>
+<svg id="art" data-art="ytLive"></svg>
+<div class="abs sunar"><b>MİKRO DÜNYA</b> SUNAR</div>
+<div class="abs t1">GİZEMLİ</div>
+<div class="abs t2">KURYE</div>
+<div class="abs full"><span>1. SEZON · TAM HALİ</span></div>
+<svg class="yt" viewBox="0 0 700 200">
+  <rect x="10" y="10" width="680" height="180" rx="40" fill="#ff0033" stroke="#16121c" stroke-width="10"/>
+  <path d="M 70,60 L 150,100 L 70,140 Z" fill="#fff" stroke="#16121c" stroke-width="6" stroke-linejoin="round"/>
+  <text x="410" y="128" text-anchor="middle" font-family="Bangers" font-size="104" letter-spacing="6" fill="#fff" stroke="#16121c" stroke-width="5" paint-order="stroke">YOUTUBE'DA</text>
+</svg>
+<div class="abs live"><span>YAYINDA!</span></div>
+<div class="abs hint" id="hint"><span>▼ <b>BAĞLANTIYA TIKLA</b>, HEMEN İZLE! ▼</span></div>
+<div class="abs go" id="go" style="display:none"><span>PROFİLDEKİ BAĞLANTIYA TIKLA,<br/>14 DAKİKA TEK PARÇA İZLE!</span></div>
+<script src="../assets/comic.js"></script>
+<script src="../assets/comic_ep.js"></script>
+<script>
+  const tiktok = new URLSearchParams(location.search).get("p") === "tiktok";
+  if (tiktok) { document.getElementById("hint").style.display = "none"; document.getElementById("go").style.display = "block"; }
+  const L = Comic.lib;
+  L.PANELS.ytLive = function (rand) {
+    const g = L.nid("bg");
+    let s = `<defs><linearGradient id="${g}" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#2b1a6e"/><stop offset="0.55" stop-color="#7b2fbf"/><stop offset="1" stop-color="#e2338f"/></linearGradient></defs>` + L.rect(0, 0, 1080, 1920, `url(#${g})`);
+    for (let i = 0; i < 26; i++) {
+      const a0 = (i / 26) * Math.PI * 2, a1 = a0 + Math.PI / 26, r = 1600, cx = 540, cy = 860;
+      if (i % 2) s += `<path d="M ${cx},${cy} L ${cx + Math.cos(a0) * r},${cy + Math.sin(a0) * r} L ${cx + Math.cos(a1) * r},${cy + Math.sin(a1) * r} Z" fill="#ffffff" opacity="0.06"/>`;
+    }
+    s += L.dots(0, 0, 1080, 1920, 0.08, true);
+    const cols = ["#ffe14a", "#3de0d0", "#ff3d8b", "#7cff6b", "#ffffff", "#4da3ff"];
+    for (let i = 0; i < 80; i++) {
+      const x = rand() * 1080, y = 120 + rand() * 1250, c = cols[i % cols.length], r = rand() * 360;
+      s += i % 3 ? `<rect x="${x}" y="${y}" width="${14 + rand() * 12}" height="${26 + rand() * 12}" fill="${c}" stroke="#16121c" stroke-width="3" transform="rotate(${r} ${x} ${y})"/>`
+                 : `<circle cx="${x}" cy="${y}" r="${7 + rand() * 7}" fill="${c}" stroke="#16121c" stroke-width="3"/>`;
+    }
+    if (!tiktok) {  // empty glow for the link sticker
+      const sp = L.nid("sp");
+      s += `<defs><radialGradient id="${sp}"><stop offset="0" stop-color="#fff6a8" stop-opacity="0.55"/><stop offset="1" stop-color="#fff6a8" stop-opacity="0"/></radialGradient></defs><ellipse cx="540" cy="1320" rx="430" ry="110" fill="url(#${sp})"/>`;
+    }
+    const y0 = 1440;
+    s += L.rect(0, y0, 1080, 480, "#3de0d0") + L.dots(0, y0, 1080, 480, 0.14) + L.line(`M 0,${y0} L 1080,${y0}`, 10);
+    s += L.bust("cem", "navysuit", "smile", { t: `translate(300 ${y0 + 260}) scale(0.74)`, light: "left" });
+    s += L.bust("ece", "white", "kind", { t: `translate(790 ${y0 + 280}) scale(0.7)`, noGlasses: true });
+    return s;
+  };
+  Comic.drawAll(document);
+</script>
+</body></html>
