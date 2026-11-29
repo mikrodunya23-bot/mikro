@@ -1,0 +1,180 @@
+{
+ "total": 62.4,
+ "segments": [
+  {
+   "id": "01",
+   "who": "nar",
+   "text": "You wake up in your bed.",
+   "start": 0.8,
+   "end": 2.548
+  },
+  {
+   "id": "02",
+   "who": "nar",
+   "text": "Same room. Same sheets. Same morning light.",
+   "start": 2.798,
+   "end": 6.658
+  },
+  {
+   "id": "03",
+   "who": "nar",
+   "text": "For a second... everything feels normal.",
+   "start": 6.908,
+   "end": 9.601
+  },
+  {
+   "id": "04",
+   "who": "nar",
+   "text": "Then you walk into the kitchen.",
+   "start": 9.951,
+   "end": 11.726
+  },
+  {
+   "id": "05",
+   "who": "nar",
+   "text": "Your mother drops her coffee.",
+   "start": 11.926,
+   "end": 14.013
+  },
+  {
+   "id": "06",
+   "who": "mom",
+   "text": "Who are you? How did you get in here?",
+   "start": 14.913,
+   "end": 16.982
+  },
+  {
+   "id": "07",
+   "who": "nar",
+   "text": "You laugh.",
+   "start": 17.282,
+   "end": 18.03
+  },
+  {
+   "id": "08",
+   "who": "main",
+   "text": "Mom... it's me.",
+   "start": 18.13,
+   "end": 20.29
+  },
+  {
+   "id": "09",
+   "who": "nar",
+   "text": "But she backs away. Like you're dangerous.",
+   "start": 20.74,
+   "end": 23.834
+  },
+  {
+   "id": "10",
+   "who": "nar",
+   "text": "Your little brother hides behind her.",
+   "start": 24.034,
+   "end": 25.841
+  },
+  {
+   "id": "11",
+   "who": "nar",
+   "text": "You look at the family photos on the fridge.",
+   "start": 26.291,
+   "end": 28.439
+  },
+  {
+   "id": "12",
+   "who": "nar",
+   "text": "Every single one... has you in it.",
+   "start": 28.639,
+   "end": 31.573
+  },
+  {
+   "id": "13",
+   "who": "nar",
+   "text": "Smiling. Hugging them.",
+   "start": 31.773,
+   "end": 33.721
+  },
+  {
+   "id": "14",
+   "who": "nar",
+   "text": "Except... it's not you.",
+   "start": 34.071,
+   "end": 36.387
+  },
+  {
+   "id": "15",
+   "who": "nar",
+   "text": "Because you're standing right here.",
+   "start": 36.637,
+   "end": 38.657
+  },
+  {
+   "id": "16",
+   "who": "nar",
+   "text": "Then the front door opens.",
+   "start": 39.207,
+   "end": 40.609
+  },
+  {
+   "id": "17",
+   "who": "nar",
+   "text": "Someone walks in, holding grocery bags.",
+   "start": 40.959,
+   "end": 44.013
+  },
+  {
+   "id": "18",
+   "who": "nar",
+   "text": "Same face. Same voice. Same everything.",
+   "start": 44.213,
+   "end": 48.379
+  },
+  {
+   "id": "19",
+   "who": "nar",
+   "text": "Your mother runs to him.",
+   "start": 48.729,
+   "end": 50.108
+  },
+  {
+   "id": "20",
+   "who": "mom",
+   "text": "Oh, thank God you're home.",
+   "start": 50.258,
+   "end": 51.912
+  },
+  {
+   "id": "21",
+   "who": "nar",
+   "text": "He looks at you over her shoulder.",
+   "start": 52.362,
+   "end": 54.344
+  },
+  {
+   "id": "22",
+   "who": "nar",
+   "text": "And smiles.",
+   "start": 54.544,
+   "end": 55.584
+  },
+  {
+   "id": "23",
+   "who": "twin",
+   "text": "I told you...",
+   "start": 56.084,
+   "end": 57.341
+  },
+  {
+   "id": "24",
+   "who": "nar",
+   "text": "he whispers.",
+   "start": 57.391,
+   "end": 58.71
+  },
+  {
+   "id": "25",
+   "who": "twin",
+   "text": "You're not supposed to be here.",
+   "start": 58.81,
+   "end": 60.797
+  }
+ ]
+}

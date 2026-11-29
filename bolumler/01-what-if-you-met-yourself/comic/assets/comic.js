@@ -85,6 +85,10 @@
     laugh: { lid: 0.62, bi: -6, bo: 2, mouth: "kind" },
     lookUp: { lid: 0, bi: -14, bo: -8, mouth: "gasp", look: [0, -9] },
     whisper: { lid: 0.32, bi: -10, bo: 2, mouth: "talk", look: [-10, 2] },
+    scream: { round: true, bi: -26, bo: -8, mouth: "shout" },
+    relief: { lid: 0.55, bi: -14, bo: 4, mouth: "kind" },
+    calm: { lid: 0.3, bi: -4, bo: 0, mouth: "smile" },
+    sleepy: { lid: 0.7, bi: -2, bo: 0, mouth: "neutral" },
   };
 
   function eye(x, c, e, side) {
@@ -218,6 +222,7 @@
     gown: ["#bcd9e8", "#93b8cc", "plain"], black: ["#1b1a20", "#0c0b10", "suit", "#0c0b10"], green: ["#2e9d55", "#1f7a3e", "courier"],
     sec: ["#3b3f4c", "#272a33", "blazer"],
     hoodie: ["#2e3240", "#1b1e28", "hoodie"],
+    darktee: ["#2a2c36", "#191a22", "plain"], apron: ["#e9d6b0", "#c9b48a", "plain"],
     cardigan: ["#7e4a86", "#5c3264", "coat"], tee: ["#e8a630", "#c4861c", "plain"], flannel: ["#a8322e", "#7c2220", "coat"], cream: ["#f1e6d2", "#d6c6a8", "plain"],
   };
   // torso, neck base at y=232, centred on x=0
