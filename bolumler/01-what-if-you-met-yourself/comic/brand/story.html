@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Bangers"; src: url("../assets/fonts/bangers-latin.woff2") format("woff2"); }
+html,body{margin:0;background:#000}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Bangers",sans-serif;background:#0d1430}
+#s svg{position:absolute;left:0;top:0;width:1080px;height:1920px;transform:scale(1.02) translateY(-30px)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,26,.85) 0%,rgba(7,9,26,0) 22%,rgba(7,9,26,0) 52%,rgba(7,9,26,.92) 74%,rgba(7,9,26,.96) 100%)}
+.brand{position:absolute;top:250px;left:0;right:0;text-align:center}
+.brand span{display:inline-block;background:#16121c;color:#ffd84a;border:5px solid #ffd84a;font-size:46px;letter-spacing:10px;padding:8px 26px 4px}
+.new{position:absolute;top:350px;left:70px;transform:rotate(-4deg);background:#e83b2e;color:#fff;border:6px solid #16121c;box-shadow:8px 8px 0 #16121c;font-size:58px;letter-spacing:4px;padding:10px 26px 4px}
+.title{position:absolute;top:1130px;left:60px;right:60px;text-align:center;line-height:.92}
+.title b{display:block;font-weight:normal;color:#ffd84a;font-size:150px;-webkit-text-stroke:11px #16121c;paint-order:stroke fill;text-shadow:12px 12px 0 #16121c;letter-spacing:4px}
+.title b.w{color:#fff;font-size:118px}
+.part{position:absolute;top:1505px;left:0;right:0;text-align:center}
+.part span{display:inline-block;background:#ffd84a;color:#16121c;border:6px solid #16121c;box-shadow:10px 10px 0 #16121c;font-size:60px;letter-spacing:4px;padding:12px 34px 6px;transform:rotate(-2deg)}
+.tap{position:absolute;top:1625px;left:0;right:0;text-align:center;color:#fff;font-size:44px;letter-spacing:5px}
+.tap i{font-style:normal;color:#ffd84a}
+</style></head><body><div id="s">
+<svg data-art="same"></svg><div class="shade"></div>
+<div class="brand"><span>MICROVERSE</span></div>
+<div class="new">NEW EPISODE!</div>
+<div class="title"><b class="w">WHAT IF YOU</b><b>MET YOURSELF?</b></div>
+<div class="part"><span>PART 1 / 6 · OUT NOW</span></div>
+<div class="tap"><i>▼</i> TAP THE LINK TO WATCH <i>▼</i></div>
+</div>
+<script src="../assets/comic.js"></script><script src="../assets/comic_ep.js"></script>
+<script>Comic.drawAll(document); document.fonts.ready.then(()=>window.__ready=true);</script>
+</body></html>
