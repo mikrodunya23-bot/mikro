@@ -125,13 +125,24 @@
       return s;
     },
     family(rand) {
-      let s = rect(0, 0, 1080, 1920, "#b9bdc6") + dots(0, 0, 1080, 1920, 0.08);
-      s += rect(0, 0, 1080, 300, "#a3a8b2") + rect(380, 120, 320, 200, "#e8ebf0", 6);
-      s += bust("anne", "white", "shocked", { t: "translate(230 1050) scale(0.62)" });
-      s += bust("baba", "sweater", "angry", { t: "translate(540 1000) scale(0.66)" });
-      s += bust("kardes", "blue", "shocked", { t: "translate(850 1050) scale(0.62)" });
-      s += pth("M -20,1520 L 1100,1520 L 1100,1940 L -20,1940 Z", "#7d6656", 8) + dots(0, 1520, 1080, 420, 0.18);
-      s += `<text x="540" y="560" text-anchor="middle" font-family="Bangers" font-size="190" fill="#ffffff" stroke="${INK}" stroke-width="12" paint-order="stroke" transform="rotate(-6 540 560)">?!</text>`;
+      // soğuk, soluk mutfak: herkes ona yabancıya bakar gibi bakıyor
+      let s = rect(0, 0, 1080, 1920, "#aeb4bf") + dots(0, 0, 1080, 1920, 0.08);
+      s += rect(0, 0, 1080, 360, "#9aa1ad") + line("M 0,360 L 1080,360", 6);
+      for (let i = 0; i < 4; i++) s += rect(40 + i * 250, 60, 220, 260, "#c3c8d1", 6) + `<circle cx="${220 + i * 250}" cy="190" r="10" fill="${INK}"/>`;   // dolaplar
+      s += rect(800, 420, 240, 820, "#dfe3e8", 7) + line("M 800,700 L 1040,700", 6) + line("M 1010,480 L 1010,640", 8) + line("M 1010,760 L 1010,900", 8); // buzdolabı
+      s += rect(70, 440, 330, 300, "#e9edf2", 7) + line("M 235,440 L 235,740", 6) + line("M 70,590 L 400,590", 6);                                           // pencere
+      // arka sıra
+      s += bust("nine", "cardigan", "scared", { t: "translate(300 1010) scale(0.54) rotate(-4)" });
+      s += bust("babaK", "flannel", "angry", { t: "translate(680 950) scale(0.68) rotate(3)" });
+      // masa
+      s += pth("M -40,1290 L 1120,1250 L 1120,1420 L -40,1460 Z", "#8a6e5a", 8) + dots(0, 1250, 1080, 200, 0.18);
+      s += pth("M -40,1460 L 1120,1420 L 1120,1940 L -40,1940 Z", "#6e5646", 8) + dots(0, 1420, 1080, 520, 0.22);
+      s += G("translate(520 1270)", pth("M -40,-50 L 40,-50 L 34,10 L -34,10 Z", "#f4f1ea", 5) + line("M 40,-36 q 26,4 22,24 q -4,12 -24,10", 5)) + G("translate(330 1300) rotate(70)", pth("M -40,-50 L 40,-50 L 34,10 L -34,10 Z", "#f4f1ea", 5));
+      // ön sıra
+      s += bust("sevgili", "cream", "shocked", { t: "translate(250 1430) scale(0.74) rotate(-6)" });
+      s += G("translate(250 1430) scale(0.74) rotate(-6)", G("translate(30 150) scale(1.05) rotate(-8)", hand("open", L.CH.sevgili.skin)));   // eli ağzında
+      s += bust("cocuk", "tee", "suspicious", { t: "translate(800 1500) scale(0.5) rotate(5)" });
+      s += `<text x="500" y="840" text-anchor="middle" font-family="Bangers" font-size="190" fill="#ffffff" stroke="${INK}" stroke-width="12" paint-order="stroke" transform="rotate(-8 500 840)">?!</text>`;
       return s;
     },
     phone(rand) {

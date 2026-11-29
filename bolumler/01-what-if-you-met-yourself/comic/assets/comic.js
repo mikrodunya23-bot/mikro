@@ -61,6 +61,10 @@
     anne: { skin: "#efc3a0", shade: "#cf9a78", hair: "#5a3a2a", hl: "#8a6048", iris: "#4a2c18", female: true, style: "bob", lips: "#a8424e", old: true },
     baba: { skin: "#dca57f", shade: "#b77d58", hair: "#8d8d96", hl: "#cfcfd6", iris: "#3a2a1a", style: "short", jaw: "wide", mustache: "#6a6a72", old: true },
     kardes: { skin: "#f0c4a2", shade: "#d29c79", hair: "#2a1d18", hl: "#5a4036", iris: "#4a2c18", female: true, style: "wavy", lips: "#c0394d" },
+    nine: { skin: "#f2cfb4", shade: "#d3a88c", hair: "#d4d4dc", hl: "#ffffff", brow: "#b0b0ba", iris: "#5a6e86", female: true, style: "bun", glasses: true, old: true, lips: "#b0606a" },
+    babaK: { skin: "#c98f68", shade: "#a06a48", hair: null, iris: "#2b1d14", jaw: "wide", style: "bald", beard: "#8a8a92", beardOp: 0.85, brow: "#6a6a72", old: true },
+    sevgili: { skin: "#f6d2b8", shade: "#dcab8e", hair: "#b8442a", hl: "#e8805a", brow: "#8a3420", iris: "#3a7a4a", female: true, style: "long", lips: "#d23b52", freckles: true },
+    cocuk: { skin: "#a8724e", shade: "#865436", hair: "#1a1210", hl: "#4a3a30", iris: "#2b1d14", style: "curly" },
     exec3: { skin: "#f0c6a4", shade: "#cf9c7a", hair: "#8d8d96", hl: "#cfcfd6", iris: "#335", female: true, style: "bob", lips: "#9a3340" },
   };
   const EXPR = {
@@ -127,6 +131,8 @@
 
   function hairBack(c) {
     if (c.style === "wavy") return pth("M -152,-60 C -200,60 -185,200 -150,260 C -120,300 -60,292 -40,250 L 40,250 C 60,292 120,300 150,260 C 185,200 200,60 152,-60 C 120,-200 -120,-200 -152,-60 Z", c.hair);
+    if (c.style === "long") return pth("M -150,-40 C -186,90 -176,270 -150,340 C -120,372 -70,360 -56,330 L 56,330 C 70,360 120,372 150,340 C 176,270 186,90 150,-40 C 120,-206 -120,-206 -150,-40 Z", c.hair);
+    if (c.style === "curly") { let r = ""; for (let i = 0; i < 13; i++) { const a = Math.PI * (0.95 + i * 1.1 / 12); r += `<circle cx="${(Math.cos(a) * 150).toFixed(1)}" cy="${(-40 + Math.sin(a) * 150).toFixed(1)}" r="52" fill="${c.hair}" stroke="${INK}" stroke-width="6"/>`; } return r; }
     if (c.style === "messy") return pth("M -150,-30 C -184,-120 -150,-200 -60,-226 C 30,-250 150,-210 162,-110 C 170,-60 156,-10 146,20 L -146,20 Z", c.hair);
     if (c.style === "bob") return pth("M -146,-50 C -170,60 -160,150 -132,182 L 132,182 C 160,150 170,60 146,-50 C 122,-190 -122,-190 -146,-50 Z", c.hair);
     return "";
@@ -140,6 +146,9 @@
         return pth("M -140,-10 C -176,-90 -150,-186 -70,-214 C -20,-246 60,-240 104,-206 C 168,-170 178,-80 142,-8 C 136,-60 118,-92 96,-104 C 104,-70 90,-44 70,-34 C 74,-66 58,-92 34,-104 C 30,-70 6,-50 -20,-46 C -6,-74 -14,-96 -30,-108 C -46,-76 -78,-58 -104,-56 C -92,-80 -96,-100 -104,-110 C -124,-84 -132,-48 -140,-10 Z", c.hair) +
           line("M -110,-150 Q -60,-196 0,-196", 5, c.hl) + line("M 30,-198 Q 90,-190 124,-140", 5, c.hl) + line("M -60,-120 Q -30,-150 10,-150", 4, c.hl) +
           pth("M -58,-96 C -70,-60 -64,-30 -48,-14 C -50,-44 -40,-70 -30,-86 Z", c.hair, 4) + pth("M 40,-100 C 56,-70 60,-44 52,-22 C 44,-46 32,-64 22,-80 Z", c.hair, 4);
+      case "long":
+        return pth("M -134,-14 C -150,-176 140,-186 134,-20 C 116,-92 44,-122 -16,-114 C -48,-80 -96,-50 -134,-14 Z", c.hair) + line("M -80,-140 Q -10,-170 70,-140", 5, c.hl) + line("M 100,-100 Q 128,-60 132,-20", 4, c.hl);
+      case "curly": { let r = ""; for (let i = 0; i < 9; i++) { const a = Math.PI * (1.08 + i * 0.84 / 8); r += `<circle cx="${(Math.cos(a) * 118).toFixed(1)}" cy="${(-50 + Math.sin(a) * 104).toFixed(1)}" r="40" fill="${c.hair}" stroke="${INK}" stroke-width="5"/>`; } return r + line("M -60,-150 q 20,-14 40,0", 4, c.hl) + line("M 20,-156 q 20,-14 40,0", 4, c.hl); }
       case "short":
         return pth("M -134,-40 C -146,-160 146,-160 134,-40 C 120,-100 70,-118 0,-116 C -70,-118 -120,-100 -134,-40 Z", c.hair);
       case "bun":
@@ -209,6 +218,7 @@
     gown: ["#bcd9e8", "#93b8cc", "plain"], black: ["#1b1a20", "#0c0b10", "suit", "#0c0b10"], green: ["#2e9d55", "#1f7a3e", "courier"],
     sec: ["#3b3f4c", "#272a33", "blazer"],
     hoodie: ["#2e3240", "#1b1e28", "hoodie"],
+    cardigan: ["#7e4a86", "#5c3264", "coat"], tee: ["#e8a630", "#c4861c", "plain"], flannel: ["#a8322e", "#7c2220", "coat"], cream: ["#f1e6d2", "#d6c6a8", "plain"],
   };
   // torso, neck base at y=232, centred on x=0
   function torso(kind) {
