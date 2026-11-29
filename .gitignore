@@ -4,3 +4,6 @@ bolumler/*/ses/islenmis/
 bolumler/*/ses/v2/islenmis/
 bolumler/*/ses/v2/kirpik/
 __pycache__/
+bolumler/*/comic/goruntu*.mp4
+bolumler/*/comic/snap_*.png
+bolumler/*/comic/part_*.mp4
