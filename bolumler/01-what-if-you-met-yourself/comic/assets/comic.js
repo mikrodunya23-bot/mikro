@@ -89,6 +89,8 @@
     relief: { lid: 0.55, bi: -14, bo: 4, mouth: "kind" },
     calm: { lid: 0.3, bi: -4, bo: 0, mouth: "smile" },
     sleepy: { lid: 0.7, bi: -2, bo: 0, mouth: "neutral" },
+    tired: { lid: 0.5, bi: -18, bo: 8, mouth: "flat" },
+    shout: { round: true, bi: -10, bo: -14, mouth: "shout" },
   };
 
   function eye(x, c, e, side) {

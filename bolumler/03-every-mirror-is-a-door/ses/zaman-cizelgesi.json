@@ -1,0 +1,194 @@
+{
+ "total": 64.33,
+ "segments": [
+  {
+   "id": "01",
+   "who": "nar",
+   "text": "They call the police.",
+   "start": 0.9,
+   "end": 2.098
+  },
+  {
+   "id": "02",
+   "who": "nar",
+   "text": "You run.",
+   "start": 2.248,
+   "end": 3.59
+  },
+  {
+   "id": "03",
+   "who": "nar",
+   "text": "You don't stop until you're back on that empty street.",
+   "start": 3.69,
+   "end": 6.07
+  },
+  {
+   "id": "04",
+   "who": "nar",
+   "text": "Your phone rings.",
+   "start": 6.92,
+   "end": 7.93
+  },
+  {
+   "id": "05",
+   "who": "nar",
+   "text": "It's your own number. Again.",
+   "start": 8.08,
+   "end": 11.014
+  },
+  {
+   "id": "06",
+   "who": "nar",
+   "text": "You answer.",
+   "start": 11.264,
+   "end": 12.158
+  },
+  {
+   "id": "07",
+   "who": "phone",
+   "text": "Listen. We don't have much time.",
+   "start": 12.458,
+   "end": 14.7
+  },
+  {
+   "id": "08",
+   "who": "nar",
+   "text": "It's your voice. But tired. Broken.",
+   "start": 14.85,
+   "end": 18.335
+  },
+  {
+   "id": "09",
+   "who": "phone",
+   "text": "I'm you. The real you... from tomorrow.",
+   "start": 18.585,
+   "end": 22.179
+  },
+  {
+   "id": "10",
+   "who": "phone",
+   "text": "The man you met last night wasn't me.",
+   "start": 22.329,
+   "end": 24.537
+  },
+  {
+   "id": "11",
+   "who": "phone",
+   "text": "He came out of the glass.",
+   "start": 24.687,
+   "end": 26.157
+  },
+  {
+   "id": "12",
+   "who": "nar",
+   "text": "You ask,",
+   "start": 26.607,
+   "end": 27.544
+  },
+  {
+   "id": "13",
+   "who": "main",
+   "text": "What does he want?",
+   "start": 27.694,
+   "end": 28.863
+  },
+  {
+   "id": "14",
+   "who": "phone",
+   "text": "Everything. Your family. Your name. Your life.",
+   "start": 29.113,
+   "end": 32.797
+  },
+  {
+   "id": "15",
+   "who": "phone",
+   "text": "Every mirror is a door. And he needs one last thing.",
+   "start": 32.947,
+   "end": 36.51
+  },
+  {
+   "id": "16",
+   "who": "phone",
+   "text": "Your reflection.",
+   "start": 36.66,
+   "end": 37.644
+  },
+  {
+   "id": "17",
+   "who": "phone",
+   "text": "If you look into a mirror before midnight... he takes your place forever.",
+   "start": 38.094,
+   "end": 43.219
+  },
+  {
+   "id": "18",
+   "who": "phone",
+   "text": "And you'll end up where I am.",
+   "start": 43.369,
+   "end": 45.307
+  },
+  {
+   "id": "19",
+   "who": "main",
+   "text": "Where are you?",
+   "start": 45.757,
+   "end": 46.753
+  },
+  {
+   "id": "20",
+   "who": "nar",
+   "text": "you ask.",
+   "start": 46.903,
+   "end": 48.014
+  },
+  {
+   "id": "21",
+   "who": "nar",
+   "text": "Silence.",
+   "start": 48.214,
+   "end": 49.557
+  },
+  {
+   "id": "22",
+   "who": "nar",
+   "text": "Then you hear it.",
+   "start": 50.457,
+   "end": 52.161
+  },
+  {
+   "id": "23",
+   "who": "nar",
+   "text": "Knocking.",
+   "start": 52.311,
+   "end": 53.506
+  },
+  {
+   "id": "24",
+   "who": "nar",
+   "text": "From inside the phone.",
+   "start": 54.006,
+   "end": 55.724
+  },
+  {
+   "id": "25",
+   "who": "nar",
+   "text": "You slowly turn it over.",
+   "start": 56.024,
+   "end": 57.766
+  },
+  {
+   "id": "26",
+   "who": "nar",
+   "text": "And in the black glass of the screen...",
+   "start": 57.916,
+   "end": 60.091
+  },
+  {
+   "id": "27",
+   "who": "nar",
+   "text": "your own face is screaming.",
+   "start": 60.341,
+   "end": 62.535
+  }
+ ]
+}

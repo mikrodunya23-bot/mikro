@@ -1,0 +1,166 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>What If You Met Yourself — Part 3</title><style>
+@font-face { font-family: "Bangers"; src: url("../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin.woff2") format("woff2"); }
+@font-face { font-family: "Bangers"; src: url("../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+html, body { margin: 0; background: #000; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0d1430; font-family: "Bangers", sans-serif; }
+.panel { position: absolute; inset: 0; overflow: hidden; }
+.cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+.cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.txt { position: absolute; width: 800px; z-index: 10; }
+.nar-in { position: relative; display: inline-block; background: #ffd84a; color: #16121c; border: 6px solid #16121c; box-shadow: 10px 10px 0 #16121c;
+          padding: 18px 30px 14px; line-height: 1.06; letter-spacing: 2px; transform-origin: 0% 0%; }
+.bl-in, .th-in, .zap-in { position: relative; display: inline-block; background: #ffffff; color: #16121c; border: 7px solid #16121c; border-radius: 60px;
+          padding: 30px 40px 22px; line-height: 1.06; letter-spacing: 2px; text-align: center; transform-origin: var(--tx) 120%; }
+.bl-in::before { content: ""; position: absolute; left: calc(var(--tx) - 30px); bottom: -62px; border-left: 30px solid transparent; border-right: 30px solid transparent; border-top: 62px solid #16121c; }
+.bl-in::after { content: ""; position: absolute; left: calc(var(--tx) - 20px); bottom: -46px; border-left: 20px solid transparent; border-right: 20px solid transparent; border-top: 48px solid #ffffff; }
+.tw { background: #f3e9ff; border-color: #16121c; color: #3a0d5c; }
+.bl-in.tw::after { border-top-color: #f3e9ff; }
+.th-in { border-style: dashed; border-radius: 90px; font-style: italic; }
+.th-in::before { content: ""; position: absolute; left: calc(var(--tx) - 22px); bottom: -52px; width: 44px; height: 34px; border-radius: 50%; background: #f3e9ff; border: 6px solid #16121c; }
+.th-in::after { content: ""; position: absolute; left: calc(var(--tx) - 4px); bottom: -88px; width: 24px; height: 20px; border-radius: 50%; background: #f3e9ff; border: 5px solid #16121c; }
+.zap-in { background: #dff4ff; border-radius: 10px; box-shadow: 10px 10px 0 #16121c; color: #0b3a66; transform: rotate(-2deg); clip-path: polygon(0 6%, 6% 0, 50% 4%, 94% 0, 100% 8%, 97% 50%, 100% 92%, 92% 100%, 50% 96%, 8% 100%, 0 94%, 3% 50%); }
+#flash, #black, #black2 { position: absolute; inset: 0; z-index: 20; opacity: 0; pointer-events: none; }
+#flash { background: #fff; } #siren { position:absolute; inset:0; z-index:9; opacity:0; mix-blend-mode:screen; background:#e83b2e; } #black, #black2 { background: #000; }
+</style></head>
+<body><div id="stage">
+<div id="p0" class="panel" style="visibility:hidden"><div id="p0-cam" class="cam"><svg data-art="police"></svg></div></div>
+<div id="p1" class="panel" style="visibility:hidden"><div id="p1-cam" class="cam"><svg data-art="run"></svg></div></div>
+<div id="p2" class="panel" style="visibility:hidden"><div id="p2-cam" class="cam"><svg data-art="streetBack"></svg></div></div>
+<div id="p3" class="panel" style="visibility:hidden"><div id="p3-cam" class="cam"><svg data-art="phoneRing"></svg></div></div>
+<div id="p4" class="panel" style="visibility:hidden"><div id="p4-cam" class="cam"><svg data-art="answer"></svg></div></div>
+<div id="p5" class="panel" style="visibility:hidden"><div id="p5-cam" class="cam"><svg data-art="split"></svg></div></div>
+<div id="p6" class="panel" style="visibility:hidden"><div id="p6-cam" class="cam"><svg data-art="tomorrowClose"></svg></div></div>
+<div id="p7" class="panel" style="visibility:hidden"><div id="p7-cam" class="cam"><svg data-art="meAsk"></svg></div></div>
+<div id="p8" class="panel" style="visibility:hidden"><div id="p8-cam" class="cam"><svg data-art="everything"></svg></div></div>
+<div id="p9" class="panel" style="visibility:hidden"><div id="p9-cam" class="cam"><svg data-art="mirrorDoors"></svg></div></div>
+<div id="p10" class="panel" style="visibility:hidden"><div id="p10-cam" class="cam"><svg data-art="puddle"></svg></div></div>
+<div id="p11" class="panel" style="visibility:hidden"><div id="p11-cam" class="cam"><svg data-art="midnight"></svg></div></div>
+<div id="p12" class="panel" style="visibility:hidden"><div id="p12-cam" class="cam"><svg data-art="trapped"></svg></div></div>
+<div id="p13" class="panel" style="visibility:hidden"><div id="p13-cam" class="cam"><svg data-art="whereAreYou"></svg></div></div>
+<div id="p14" class="panel" style="visibility:hidden"><div id="p14-cam" class="cam"><svg data-art="silence"></svg></div></div>
+<div id="p15" class="panel" style="visibility:hidden"><div id="p15-cam" class="cam"><svg data-art="knock"></svg></div></div>
+<div id="p16" class="panel" style="visibility:hidden"><div id="p16-cam" class="cam"><svg data-art="turnOver"></svg></div></div>
+<div id="p17" class="panel" style="visibility:hidden"><div id="p17-cam" class="cam"><svg data-art="screamScreen"></svg></div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t01" class="nar-in" style="font-size:60px;opacity:0">THEY CALL THE POLICE.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t02" class="nar-in" style="font-size:60px;opacity:0">YOU RUN.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t03" class="nar-in" style="font-size:48px;opacity:0">YOU DON'T STOP UNTIL YOU'RE BACK ON THAT EMPTY STREET.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t04" class="nar-in" style="font-size:60px;opacity:0">YOUR PHONE RINGS.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t05" class="nar-in" style="font-size:60px;opacity:0">IT'S YOUR OWN NUMBER. AGAIN.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t06" class="nar-in" style="font-size:60px;opacity:0">YOU ANSWER.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t07" class="zap-in" style="--tx:520px;font-size:56px;opacity:0">LISTEN. WE DON'T HAVE MUCH TIME.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t08" class="nar-in" style="font-size:54px;opacity:0">IT'S YOUR VOICE. BUT TIRED. BROKEN.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t09" class="zap-in" style="--tx:520px;font-size:56px;opacity:0">I'M YOU. THE REAL YOU... FROM TOMORROW.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t10" class="zap-in" style="--tx:520px;font-size:56px;opacity:0">THE MAN YOU MET LAST NIGHT WASN'T ME.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t11" class="zap-in" style="--tx:520px;font-size:64px;opacity:0">HE CAME OUT OF THE GLASS.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t12" class="nar-in" style="font-size:60px;opacity:0">YOU ASK,</div></div>
+<div class="txt" style="left:140px;top:300px"><div id="t13" class="bl-in" style="--tx:470px;font-size:64px;opacity:0">WHAT DOES HE WANT?</div></div>
+<div class="txt" style="left:120px;top:280px"><div id="t14" class="zap-in" style="--tx:520px;font-size:50px;opacity:0">EVERYTHING. YOUR FAMILY. YOUR NAME. YOUR LIFE.</div></div>
+<div class="txt" style="left:120px;top:280px"><div id="t15" class="zap-in" style="--tx:520px;font-size:50px;opacity:0">EVERY MIRROR IS A DOOR. AND HE NEEDS ONE LAST THING.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t16" class="zap-in" style="--tx:419px;font-size:64px;opacity:0">YOUR REFLECTION.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t17" class="zap-in" style="--tx:520px;font-size:50px;opacity:0">IF YOU LOOK INTO A MIRROR BEFORE MIDNIGHT... HE TAKES YOUR PLACE FOREVER.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t18" class="zap-in" style="--tx:520px;font-size:56px;opacity:0">AND YOU'LL END UP WHERE I AM.</div></div>
+<div class="txt" style="left:140px;top:300px"><div id="t19" class="bl-in" style="--tx:368px;font-size:64px;opacity:0">WHERE ARE YOU?</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t20" class="nar-in" style="font-size:60px;opacity:0">YOU ASK.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t21" class="nar-in" style="font-size:60px;opacity:0">SILENCE.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t22" class="nar-in" style="font-size:60px;opacity:0">THEN YOU HEAR IT.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t23" class="nar-in" style="font-size:60px;opacity:0">KNOCKING.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t24" class="nar-in" style="font-size:60px;opacity:0">FROM INSIDE THE PHONE.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t25" class="nar-in" style="font-size:60px;opacity:0">YOU SLOWLY TURN IT OVER.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t26" class="nar-in" style="font-size:54px;opacity:0">AND IN THE BLACK GLASS OF THE SCREEN...</div></div>
+<div class="txt" style="left:128px;top:1700px"><div id="t27" class="nar-in" style="font-size:60px;opacity:0">YOUR OWN FACE IS SCREAMING.</div></div>
+<div id="siren"></div><div id="flash"></div><div id="black"></div><div id="black2"></div>
+</div>
+<script src="../../01-what-if-you-met-yourself/comic/assets/gsap.min.js"></script>
+<script src="../../01-what-if-you-met-yourself/comic/assets/comic.js"></script>
+<script src="comic_ep3.js"></script>
+<script>
+Comic.drawAll(document);
+const tl = gsap.timeline({paused: true});
+tl.set("#p0", {visibility: "visible"}, 0.000); tl.set("#p0", {visibility: "hidden"}, 2.148);
+tl.fromTo("#p0-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 2.148, ease: "sine.inOut"}, 0.000);
+tl.set("#p1", {visibility: "visible"}, 2.148); tl.set("#p1", {visibility: "hidden"}, 4.890);
+tl.fromTo("#p1-cam", {scale: 1.05, x: 0, y: 0}, {scale: 1.2, x: 0, y: 0, duration: 2.742, ease: "sine.inOut"}, 2.148);
+tl.set("#p2", {visibility: "visible"}, 4.890); tl.set("#p2", {visibility: "hidden"}, 6.420);
+tl.fromTo("#p2-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.06, x: 0, y: 0, duration: 1.530, ease: "sine.inOut"}, 4.890);
+tl.set("#p3", {visibility: "visible"}, 6.420); tl.set("#p3", {visibility: "hidden"}, 11.164);
+tl.fromTo("#p3-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 4.744, ease: "sine.inOut"}, 6.420);
+tl.set("#p4", {visibility: "visible"}, 11.164); tl.set("#p4", {visibility: "hidden"}, 12.358);
+tl.fromTo("#p4-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 1.194, ease: "sine.inOut"}, 11.164);
+tl.set("#p5", {visibility: "visible"}, 12.358); tl.set("#p5", {visibility: "hidden"}, 22.229);
+tl.fromTo("#p5-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.05, x: 0, y: 0, duration: 9.871, ease: "sine.inOut"}, 12.358);
+tl.set("#p6", {visibility: "visible"}, 22.229); tl.set("#p6", {visibility: "hidden"}, 26.507);
+tl.fromTo("#p6-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.12, x: 0, y: 0, duration: 4.278, ease: "sine.inOut"}, 22.229);
+tl.set("#p7", {visibility: "visible"}, 26.507); tl.set("#p7", {visibility: "hidden"}, 29.013);
+tl.fromTo("#p7-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 2.506, ease: "sine.inOut"}, 26.507);
+tl.set("#p8", {visibility: "visible"}, 29.013); tl.set("#p8", {visibility: "hidden"}, 32.847);
+tl.fromTo("#p8-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 3.834, ease: "sine.inOut"}, 29.013);
+tl.set("#p9", {visibility: "visible"}, 32.847); tl.set("#p9", {visibility: "hidden"}, 36.560);
+tl.fromTo("#p9-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.18, x: 0, y: 0, duration: 3.713, ease: "sine.inOut"}, 32.847);
+tl.set("#p10", {visibility: "visible"}, 36.560); tl.set("#p10", {visibility: "hidden"}, 37.994);
+tl.fromTo("#p10-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 1.434, ease: "sine.inOut"}, 36.560);
+tl.set("#p11", {visibility: "visible"}, 37.994); tl.set("#p11", {visibility: "hidden"}, 43.269);
+tl.fromTo("#p11-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.12, x: 0, y: 0, duration: 5.275, ease: "sine.inOut"}, 37.994);
+tl.set("#p12", {visibility: "visible"}, 43.269); tl.set("#p12", {visibility: "hidden"}, 45.657);
+tl.fromTo("#p12-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 2.388, ease: "sine.inOut"}, 43.269);
+tl.set("#p13", {visibility: "visible"}, 45.657); tl.set("#p13", {visibility: "hidden"}, 48.114);
+tl.fromTo("#p13-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 2.457, ease: "sine.inOut"}, 45.657);
+tl.set("#p14", {visibility: "visible"}, 48.114); tl.set("#p14", {visibility: "hidden"}, 50.357);
+tl.fromTo("#p14-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.04, x: 0, y: 0, duration: 2.243, ease: "sine.inOut"}, 48.114);
+tl.set("#p15", {visibility: "visible"}, 50.357); tl.set("#p15", {visibility: "hidden"}, 55.924);
+tl.fromTo("#p15-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 5.567, ease: "sine.inOut"}, 50.357);
+tl.set("#p16", {visibility: "visible"}, 55.924); tl.set("#p16", {visibility: "hidden"}, 57.816);
+tl.fromTo("#p16-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.06, x: 0, y: 0, duration: 1.892, ease: "sine.inOut"}, 55.924);
+tl.set("#p17", {visibility: "visible"}, 57.816); tl.set("#p17", {visibility: "hidden"}, 64.330);
+tl.fromTo("#p17-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.25, x: 0, y: 0, duration: 6.514, ease: "sine.inOut"}, 57.816);
+tl.fromTo("#t01", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 0.900); tl.to("#t01", {opacity: 0, duration: 0.12}, 2.198);
+tl.fromTo("#t02", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 2.248); tl.to("#t02", {opacity: 0, duration: 0.12}, 3.640);
+tl.fromTo("#t03", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 3.690); tl.to("#t03", {opacity: 0, duration: 0.12}, 6.420);
+tl.fromTo("#t04", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 6.920); tl.to("#t04", {opacity: 0, duration: 0.12}, 8.030);
+tl.fromTo("#t05", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 8.080); tl.to("#t05", {opacity: 0, duration: 0.12}, 11.214);
+tl.fromTo("#t06", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 11.264); tl.to("#t06", {opacity: 0, duration: 0.12}, 12.408);
+tl.fromTo("#t07", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 12.458); tl.to("#t07", {opacity: 0, duration: 0.12}, 14.800);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 17, yoyo: true}, 12.458); tl.set('.lip[data-who="phone"]', {opacity: 0}, 14.700);
+tl.fromTo("#t08", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 14.850); tl.to("#t08", {opacity: 0, duration: 0.12}, 18.535);
+tl.fromTo("#t09", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 18.585); tl.to("#t09", {opacity: 0, duration: 0.12}, 22.279);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 27, yoyo: true}, 18.585); tl.set('.lip[data-who="phone"]', {opacity: 0}, 22.179);
+tl.fromTo("#t10", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 22.329); tl.to("#t10", {opacity: 0, duration: 0.12}, 24.637);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 17, yoyo: true}, 22.329); tl.set('.lip[data-who="phone"]', {opacity: 0}, 24.537);
+tl.fromTo("#t11", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 24.687); tl.to("#t11", {opacity: 0, duration: 0.12}, 26.507);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 11, yoyo: true}, 24.687); tl.set('.lip[data-who="phone"]', {opacity: 0}, 26.157);
+tl.fromTo("#t12", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 26.607); tl.to("#t12", {opacity: 0, duration: 0.12}, 27.644);
+tl.fromTo("#t13", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 27.694); tl.to("#t13", {opacity: 0, duration: 0.12}, 29.063);
+tl.to('.lip[data-who="me"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 9, yoyo: true}, 27.694); tl.set('.lip[data-who="me"]', {opacity: 0}, 28.863);
+tl.fromTo("#t14", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 29.113); tl.to("#t14", {opacity: 0, duration: 0.12}, 32.897);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 29, yoyo: true}, 29.113); tl.set('.lip[data-who="phone"]', {opacity: 0}, 32.797);
+tl.fromTo("#t15", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 32.947); tl.to("#t15", {opacity: 0, duration: 0.12}, 36.610);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 27, yoyo: true}, 32.947); tl.set('.lip[data-who="phone"]', {opacity: 0}, 36.510);
+tl.fromTo("#t16", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 36.660); tl.to("#t16", {opacity: 0, duration: 0.12}, 37.994);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 7, yoyo: true}, 36.660); tl.set('.lip[data-who="phone"]', {opacity: 0}, 37.644);
+tl.fromTo("#t17", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 38.094); tl.to("#t17", {opacity: 0, duration: 0.12}, 43.319);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 39, yoyo: true}, 38.094); tl.set('.lip[data-who="phone"]', {opacity: 0}, 43.219);
+tl.fromTo("#t18", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 43.369); tl.to("#t18", {opacity: 0, duration: 0.12}, 45.657);
+tl.to('.lip[data-who="phone"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 15, yoyo: true}, 43.369); tl.set('.lip[data-who="phone"]', {opacity: 0}, 45.307);
+tl.fromTo("#t19", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 45.757); tl.to("#t19", {opacity: 0, duration: 0.12}, 46.853);
+tl.to('.lip[data-who="me"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 7, yoyo: true}, 45.757); tl.set('.lip[data-who="me"]', {opacity: 0}, 46.753);
+tl.fromTo("#t20", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 46.903); tl.to("#t20", {opacity: 0, duration: 0.12}, 48.164);
+tl.fromTo("#t21", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 48.214); tl.to("#t21", {opacity: 0, duration: 0.12}, 49.907);
+tl.fromTo("#t22", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 50.457); tl.to("#t22", {opacity: 0, duration: 0.12}, 52.261);
+tl.fromTo("#t23", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 52.311); tl.to("#t23", {opacity: 0, duration: 0.12}, 53.856);
+tl.fromTo("#t24", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 54.006); tl.to("#t24", {opacity: 0, duration: 0.12}, 55.974);
+tl.fromTo("#t25", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 56.024); tl.to("#t25", {opacity: 0, duration: 0.12}, 57.866);
+tl.fromTo("#t26", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 57.916); tl.to("#t26", {opacity: 0, duration: 0.12}, 60.291);
+tl.fromTo("#t27", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 60.341); tl.to("#t27", {opacity: 0, duration: 0.12}, 62.885);
+tl.set("#stage", {x: -18}, 2.248); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 2.258);
+tl.set("#flash", {opacity: 0.85}, 26.207); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 26.217);
+tl.set("#flash", {opacity: 0.85}, 43.269); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 43.279);
+tl.set("#flash", {opacity: 0.85}, 62.635); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 62.645);
+tl.set("#stage", {x: -18}, 62.635); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 62.645);
+tl.set("#stage", {x: -18}, 52.311); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 52.321);
+tl.fromTo("#black2", {opacity: 0}, {opacity: 1, duration: 1.1}, 63.030);
+tl.set("#siren", {opacity: 0}, 0); tl.to("#siren", {keyframes: [{opacity: .35, backgroundColor: "#e83b2e", duration: .25}, {opacity: .05, duration: .2}, {opacity: .35, backgroundColor: "#2f6bff", duration: .25}, {opacity: .05, duration: .2}], repeat: 2, ease: "none"}, 0); tl.set("#siren", {opacity: 0}, 2.148);
+tl.set({}, {}, 64.330);
+window.__tl = tl; window.TOTAL = 64.33;
+window.seek = (t) => { tl.seek(t, false); };
+document.fonts.ready.then(() => { window.__ready = true; });
+</script></body></html>
