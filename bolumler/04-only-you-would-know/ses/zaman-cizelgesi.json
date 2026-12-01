@@ -1,0 +1,201 @@
+{
+ "total": 63.29,
+ "segments": [
+  {
+   "id": "01",
+   "who": "nar",
+   "text": "Midnight is six hours away.",
+   "start": 0.8,
+   "end": 3.13
+  },
+  {
+   "id": "02",
+   "who": "nar",
+   "text": "No mirrors. No windows. No reflections.",
+   "start": 3.33,
+   "end": 6.447
+  },
+  {
+   "id": "03",
+   "who": "nar",
+   "text": "Easy... right?",
+   "start": 6.547,
+   "end": 8.528
+  },
+  {
+   "id": "04",
+   "who": "nar",
+   "text": "Wrong.",
+   "start": 8.728,
+   "end": 9.754
+  },
+  {
+   "id": "05",
+   "who": "nar",
+   "text": "The whole world is made of glass.",
+   "start": 10.104,
+   "end": 12.383
+  },
+  {
+   "id": "06",
+   "who": "nar",
+   "text": "Car windows. Puddles. Shop doors. Every screen.",
+   "start": 12.483,
+   "end": 16.389
+  },
+  {
+   "id": "07",
+   "who": "nar",
+   "text": "You walk with your eyes on the ground.",
+   "start": 16.589,
+   "end": 18.835
+  },
+  {
+   "id": "08",
+   "who": "nar",
+   "text": "Then someone calls your name.",
+   "start": 19.035,
+   "end": 20.656
+  },
+  {
+   "id": "09",
+   "who": "nar",
+   "text": "It's her. The person you love most.",
+   "start": 20.756,
+   "end": 23.286
+  },
+  {
+   "id": "10",
+   "who": "her",
+   "text": "I don't know why...",
+   "start": 23.486,
+   "end": 24.703
+  },
+  {
+   "id": "11",
+   "who": "nar",
+   "text": "she says.",
+   "start": 24.803,
+   "end": 25.886
+  },
+  {
+   "id": "12",
+   "who": "her",
+   "text": "But I believe you.",
+   "start": 25.986,
+   "end": 26.988
+  },
+  {
+   "id": "13",
+   "who": "her",
+   "text": "Tell me something only the real you would know.",
+   "start": 27.088,
+   "end": 29.78
+  },
+  {
+   "id": "14",
+   "who": "nar",
+   "text": "So you tell her. The secret from the night you met.",
+   "start": 29.98,
+   "end": 32.852
+  },
+  {
+   "id": "15",
+   "who": "nar",
+   "text": "She starts crying.",
+   "start": 33.052,
+   "end": 34.191
+  },
+  {
+   "id": "16",
+   "who": "her",
+   "text": "It's really you.",
+   "start": 34.291,
+   "end": 36.166
+  },
+  {
+   "id": "17",
+   "who": "nar",
+   "text": "For the first time... you feel safe.",
+   "start": 36.416,
+   "end": 39.143
+  },
+  {
+   "id": "18",
+   "who": "nar",
+   "text": "She takes your hand.",
+   "start": 39.343,
+   "end": 40.552
+  },
+  {
+   "id": "19",
+   "who": "her",
+   "text": "Come on. I know a place he can't find you.",
+   "start": 40.652,
+   "end": 43.118
+  },
+  {
+   "id": "20",
+   "who": "nar",
+   "text": "She leads you into an old building.",
+   "start": 43.318,
+   "end": 45.19
+  },
+  {
+   "id": "21",
+   "who": "nar",
+   "text": "Down a dark hallway.",
+   "start": 45.29,
+   "end": 46.793
+  },
+  {
+   "id": "22",
+   "who": "nar",
+   "text": "Into a room.",
+   "start": 46.893,
+   "end": 48.023
+  },
+  {
+   "id": "23",
+   "who": "nar",
+   "text": "The lights turn on.",
+   "start": 48.123,
+   "end": 49.23
+  },
+  {
+   "id": "24",
+   "who": "nar",
+   "text": "The walls...",
+   "start": 49.43,
+   "end": 51.01
+  },
+  {
+   "id": "25",
+   "who": "nar",
+   "text": "are covered in mirrors.",
+   "start": 51.11,
+   "end": 53.287
+  },
+  {
+   "id": "26",
+   "who": "nar",
+   "text": "Behind you, the door locks.",
+   "start": 53.637,
+   "end": 56.074
+  },
+  {
+   "id": "27",
+   "who": "nar",
+   "text": "And she whispers, in a voice that isn't hers...",
+   "start": 56.274,
+   "end": 60.304
+  },
+  {
+   "id": "28",
+   "who": "twin",
+   "text": "He knew the secret too.",
+   "start": 60.454,
+   "end": 61.888
+  }
+ ]
+}
