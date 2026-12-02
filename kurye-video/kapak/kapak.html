@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=block" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d1b3d; --navy2:#16295c; --green:#2fd164; --red:#ff3b30; --gold:#ffcc00;
+    --orange:#f7931e; --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1280px;height:720px;overflow:hidden;background:var(--navy)}
+  .wrap{position:relative;width:1280px;height:720px;font-family:'Anton','Inter',sans-serif;
+    background:
+      radial-gradient(circle at 78% 48%, rgba(255,190,40,.55) 0, rgba(255,140,0,.18) 30%, transparent 55%),
+      repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 22px, transparent 22px 44px),
+      linear-gradient(160deg,var(--navy2),var(--navy));
+  }
+  .num{position:absolute;left:48px;letter-spacing:1px;line-height:1;white-space:nowrap;
+    paint-order:stroke fill;-webkit-text-stroke:10px #fff;}
+  .n1{top:112px;font-size:140px;color:var(--green);
+    text-shadow:0 10px 0 rgba(0,0,0,.35)}
+  .slash{position:absolute;left:30px;top:175px;width:610px;height:22px;background:var(--red);
+    border:5px solid #fff;border-radius:12px;transform:rotate(-9deg);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+  .arrow{position:absolute;left:300px;top:272px;width:90px;height:84px}
+  .n2{top:370px;font-size:172px;color:var(--red);-webkit-text-stroke:12px #fff;
+    text-shadow:0 12px 0 rgba(0,0,0,.4)}
+  .tag{position:absolute;left:40px;top:18px;background:var(--gold);color:var(--navy);
+    font-size:44px;padding:4px 22px 6px;transform:rotate(-3deg);border-radius:6px;
+    box-shadow:0 6px 0 rgba(0,0,0,.35)}
+  .bar{position:absolute;left:0;bottom:0;width:100%;height:92px;background:#fff;
+    display:flex;align-items:center;padding-left:48px;color:var(--navy);font-size:64px;letter-spacing:1px}
+  .bar b{color:var(--red);font-weight:normal;margin-left:14px}
+  .courier{position:absolute;right:-6px;top:58px;width:470px;height:542px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tag">GERÇEK FATURA</div>
+
+  <div class="num n1">102.000 TL</div>
+  <div class="slash"></div>
+
+  <svg class="arrow" viewBox="0 0 120 110">
+    <path d="M38 0 H82 V52 H116 L60 108 L4 52 H38 Z" fill="#ffcc00" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  </svg>
+
+  <div class="num n2">57.000 TL?</div>
+
+  <!-- KURYE -->
+  <svg class="courier" viewBox="0 0 520 600">
+    <defs>
+      <linearGradient id="hel" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ff6a3d"/><stop offset="1" stop-color="#d63a1e"/>
+      </linearGradient>
+      <linearGradient id="vis" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1f2f5c"/><stop offset="1" stop-color="#0a1330"/>
+      </linearGradient>
+      <g id="note">
+        <rect x="-46" y="-24" width="92" height="48" rx="6" fill="#3cb371" stroke="#fff" stroke-width="4"/>
+        <circle r="14" fill="#2a8a55" stroke="#e8ffe8" stroke-width="3"/>
+        <text y="9" text-anchor="middle" font-family="Inter" font-weight="900" font-size="22" fill="#fff">₺</text>
+        <path d="M-46 -10 q-30 -26 -44 -6 q18 2 22 14 q10 -10 22 -8z" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+        <path d="M46 -10 q30 -26 44 -6 q-18 2 -22 14 q-10 -10 -22 -8z" fill="#fff" stroke="#cfd8e3" stroke-width="2"/>
+      </g>
+    </defs>
+
+    <!-- uçan paralar -->
+    <use href="#note" transform="translate(80 70) rotate(-18)"/>
+    <use href="#note" transform="translate(430 40) rotate(14) scale(.85)"/>
+    <use href="#note" transform="translate(470 230) rotate(24) scale(.7)"/>
+
+    <!-- çanta (arkada) -->
+    <rect x="110" y="250" width="300" height="230" rx="18" fill="#ffb627" stroke="#fff" stroke-width="6"/>
+    <rect x="128" y="268" width="264" height="194" rx="10" fill="none" stroke="#d98a00" stroke-width="4"/>
+    
+
+    <!-- gövde / mont -->
+    <path d="M90 600 Q100 430 200 400 H320 Q420 430 430 600 Z" fill="#f7931e" stroke="#fff" stroke-width="6"/>
+    <path d="M260 410 V600" stroke="#c96f0a" stroke-width="6"/>
+    <path d="M200 400 L260 450 L320 400" fill="#ffd27a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="120" y="520" width="80" height="16" rx="6" fill="#dfe6f0" opacity=".9"/>
+    <rect x="320" y="520" width="80" height="16" rx="6" fill="#dfe6f0" opacity=".9"/>
+
+    <!-- eller (şok pozu) -->
+    <g stroke="#fff" stroke-width="5">
+      <path d="M118 470 Q90 360 120 270" fill="none" stroke="#f7931e" stroke-width="44" stroke-linecap="round"/>
+      <path d="M402 470 Q430 360 400 270" fill="none" stroke="#f7931e" stroke-width="44" stroke-linecap="round"/>
+    </g>
+
+    <!-- kask -->
+    <ellipse cx="260" cy="250" rx="150" ry="160" fill="url(#hel)" stroke="#fff" stroke-width="7"/>
+    <path d="M150 140 Q260 70 370 140" fill="none" stroke="#fff" stroke-width="14" opacity=".9"/>
+    <!-- vizör -->
+    <rect x="140" y="190" width="240" height="120" rx="58" fill="url(#vis)" stroke="#fff" stroke-width="6"/>
+    <path d="M170 210 Q200 196 240 200" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".35" fill="none"/>
+    <!-- şaşkın gözler -->
+    <ellipse cx="215" cy="255" rx="30" ry="38" fill="#fff"/>
+    <ellipse cx="305" cy="255" rx="30" ry="38" fill="#fff"/>
+    <circle cx="215" cy="262" r="11" fill="#0d1b3d"/>
+    <circle cx="305" cy="262" r="11" fill="#0d1b3d"/>
+    <path d="M185 205 Q215 190 242 202" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M278 202 Q305 190 335 205" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <!-- çene koruması / ağız -->
+    <ellipse cx="260" cy="350" rx="26" ry="20" fill="#0d1b3d" stroke="#fff" stroke-width="5"/>
+    <!-- eldivenler (kaskın önünde) -->
+    <circle cx="118" cy="262" r="36" fill="#222c45" stroke="#fff" stroke-width="5"/>
+    <circle cx="402" cy="262" r="36" fill="#222c45" stroke="#fff" stroke-width="5"/>
+    <!-- göğüs yazısı -->
+    <rect x="285" y="470" width="120" height="34" rx="6" fill="#0d1b3d" stroke="#fff" stroke-width="3"/>
+    <text x="345" y="497" text-anchor="middle" font-family="Anton" font-size="24" fill="#ffcc00">PALET TAXI</text>
+    <!-- ter damlası -->
+    <path d="M400 150 q16 26 0 38 q-16 -12 0 -38z" fill="#7fd3ff" stroke="#fff" stroke-width="4"/>
+  </svg>
+
+  <div class="bar">CEBİME NE KALDI?<b>KURYE GERÇEKLERİ</b></div>
+</div>
+</body>
+</html>
