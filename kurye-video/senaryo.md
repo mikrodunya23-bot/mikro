@@ -1,6 +1,6 @@
 # KURYELİKTE 102 BİN HAKEDİŞ, CEBİME KALAN 57 BİN!
 
-Süre: yaklaşık 4,5–5 dakika · Tarz: animasyon, yüz yok, ElevenLabs seslendirme
+Süre: yaklaşık 5,5–6 dakika · Tarz: animasyon, yüz yok, ElevenLabs seslendirme
 İsimler: Paket Taxi → **Palet Taxi** · Migros → **Magros** · Migros Hemen → **Magros Hemen**
 
 ---
@@ -66,11 +66,11 @@ Ama cebime kalan… elli yedi bin. Peki aradaki kırk beş bin lira nereye gitti
 
 Selam arkadaşlar! Ben Palet Taxi'de, Magros Hemen siparişlerini taşıyan esnaf bir kuryeyim. Bugün çalışma saatlerimi, paket sayımı, kazancımı ve masraflarımı gerçek bir hakediş üzerinden anlatacağım. Hazırsanız başlayalım!
 
-### 2. ÇALIŞMA DÜZENİM (0:30–1:10)
+### 2. ÇALIŞMA DÜZENİM (0:30–1:25)
 
-[EKRAN] Saat animasyonu: 12 saat, "1,5 saat mola" dilimi farklı renkte.
+[EKRAN] Dijital saat 08:30'dan 20:30'a hızla akar; kadranda "1,5 saat mola" dilimi farklı renkte.
 
-Önce çalışma düzenim. Günde on iki saat iş yerindeyim, bunun bir buçuk saati mola. Ayda dört gün kadar izin yapıyorum.
+Önce çalışma düzenim. Mesaim her gün sabah sekiz buçukta başlıyor, akşam sekiz buçukta bitiyor. Yani on iki saat; bunun bir buçuk saati mola. Ayda dört gün kadar izin yapıyorum.
 
 [EKRAN] Sayaçlar sırayla açılır: "27 GÜN" → "1.000 PAKET" → "318 SAAT".
 
@@ -88,7 +88,7 @@ Ama bir kuralımız var: yirmi beş kilonun üstünü taşımıyoruz. Biz kuryey
 
 Kazancım üç parçadan oluşuyor: sabit ücret, paket başı ücret ve prim. Prim basamaklı. Günde birkaç paket fazla yaparsan bir üst basamağa çıkıyorsun. Firmanın tablosuna göre günde otuz yedi yerine otuz sekiz paket yapmak, ayda yaklaşık on bin lira fark demek. Yani o son paket bazen günün en kıymetli paketi!
 
-### 3. FATURAYI AÇIYORUZ (1:10–1:50)
+### 3. FATURAYI AÇIYORUZ (1:25–2:05)
 
 [EKRAN] Animasyonla yeniden çizilmiş hakediş ekranı (gerçek fotoğraf DEĞİL). Üç satır sırayla gelir: Sabit 46.982 · Paket başı 27.383 · Prim 27.840 → TOPLAM 102.148.
 
@@ -98,7 +98,7 @@ Gelelim hakedişe. Sabit ücretim yaklaşık kırk yedi bin, paket başı geliri
 
 Faturada yüz yirmi iki bin yazıyor ama heyecanlanmayın. Aradaki yirmi bin KDV. O bizim değil, devletin. Firma bunun bir kısmını baştan kesip devlete yatırıyor, kalanını da biz yatırıyoruz. Yani gerçek kazancımız yüz iki bin. Ve şimdi… masraflar başlıyor!
 
-### 4. MASRAFLAR (1:50–3:00)
+### 4. MASRAFLAR (2:05–3:15)
 
 [EKRAN] Hesap makinesi efekti. Her gider tek tek düşer, "tık" sesiyle eksi olarak yazılır. Sağ üstte kalan para sayacı her seferinde azalır.
 
@@ -136,7 +136,7 @@ Yani motoru sürerken sadece paket taşımıyoruz, masrafları da sırtımızda 
 
 [EKRAN] Kurye, sırtında "VERGİ, BAĞ-KUR, BENZİN" yazılı dev bir çantayla zorlanarak motor sürer.
 
-### 5. CEBE NE KALIYOR? (3:00–3:40)
+### 5. CEBE NE KALIYOR? (3:15–3:55)
 
 [EKRAN] "TOPLAM GİDER: 45.080 TL"
 
@@ -156,7 +156,33 @@ Net asgari ücret yaklaşık yirmi sekiz bin. Yani asgari ücretin iki katı kaz
 
 Üstelik bu hesapta beklenmedik arızalar yok. Bir kaza, büyük bir tamir; o ayın bütün hesabı değişir.
 
-### 6. AVANTAJLAR VE ZORLUKLAR (3:40–4:20)
+### 6. MÜŞTERİ HALLERİ (3:55–4:45)
+
+[EKRAN] Başlık kartı: "MÜŞTERİ HALLERİ". Her müşteri tipi kısa bir skeç; üstte isim etiketi çıkar.
+
+Bu kadar rakam yeter. Biraz da müşterilerden bahsedelim.
+
+[EKRAN] Etiket: "EFSANE MÜŞTERİ 🏆". Kurye poşeti asansöre koyar, kapı kapanır. Merdivenlere bakıp derin bir "oh" çeker. Arkada melek korosu sesi.
+
+Bir numaralı favorimiz: "Asansöre bırakın" diyen müşteri. Merdiven yok, kapıda bekleme yok. Bu müşterilere buradan gönülden selam olsun!
+
+[EKRAN] Etiket: "ADRES TARİFİ: EV". Telefonda adres tarifi kutusunda sadece "ev" yazar. Kurye kameraya döner, tek kaşını kaldırır.
+
+Bazen adres tarifine sadece "ev" yazıyorlar. Tamam abi, zaten eve getiriyoruz! Ama hangi ev?
+
+[EKRAN] Etiket: "BENİ ARA". Sipariş notu: "Gelince beni ara." Kurye arar: dıt… dıt… dıt… Kuryenin üstünde örümcek ağı oluşur, saat hızla döner, poşetteki dondurma erir.
+
+Bir de notuna "Gelince beni ara" yazan müşteri var. Arıyorsun, çalıyor, çalıyor… Açan yok. Kapının önünde, elinde poşet, öylece bekliyorsun. Sonra bir bakıyorsun, mesaj gelmiş: "Neredesiniz?"
+
+[EKRAN] Etiket: "KONUM SÜRPRİZİ". Haritadaki pin önce bir sokak öteye, sonra parkın ortasındaki ağaca zıplar.
+
+Konumu bir sokak öteye atanlar da var. Bazen pin parkın ortasında çıkıyor. Kardeşim, siparişi ağaca mı teslim edeyim?
+
+[EKRAN] Etiket: "ASANSÖRSÜZ 5. KAT". Kurye iki elinde 5 litrelik sularla merdiven çıkar; kat numaraları yavaşça artar, nefes sesi yükselir.
+
+Ve tabii asansörü olmayan beşinci kata dört tane beş litrelik su. O gün spor salonuna hiç gerek kalmıyor!
+
+### 7. AVANTAJLAR VE ZORLUKLAR (4:45–5:20)
 
 [EKRAN] Sol taraf yeşil ✓ liste: Düzenli aylık ödeme · Çalıştıkça artan prim · Öğle yemeği · Çanta firmadan
 
@@ -170,7 +196,7 @@ Zor tarafları? Uzun saatler, trafik, yağmur, kar, sıcak.
 
 Bazen paket yetiştirirken kendini Formula 1 pilotu sanıyorsun. Ama sonunda seni bekleyen şey pit stop değil, benzin istasyonu!
 
-### 7. KAPANIŞ (4:20–5:00)
+### 8. KAPANIŞ (5:20–5:50)
 
 [EKRAN] Soru kartı: "27 gün · günde 12 saat · 57.000 TL → Yapar mıydın?"
 
@@ -195,11 +221,12 @@ Bir kurye ayda 100 bin TL kazanır mı? Kazanıyor, ama cebine ne kadar kalıyor
 
 00:00 Giriş
 00:30 Çalışma düzenim
-01:10 Faturayı açıyoruz
-01:50 Masraflar
-03:00 Cebe ne kalıyor?
-03:40 Avantajlar ve zorluklar
-04:20 Siz olsanız yapar mıydınız?
+01:25 Faturayı açıyoruz
+02:05 Masraflar
+03:15 Cebe ne kalıyor?
+03:55 Müşteri halleri
+04:45 Avantajlar ve zorluklar
+05:20 Siz olsanız yapar mıydınız?
 
 *Videodaki rakamlar kişisel deneyimdir; bölgeye, paket sayısına ve vergi durumuna göre değişir. Vergi konusunda mali müşavirinize danışın.*
 
