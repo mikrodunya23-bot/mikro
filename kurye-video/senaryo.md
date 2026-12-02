@@ -76,6 +76,14 @@ Selam arkadaşlar! Ben Palet Taxi'de, Magros Hemen siparişlerini taşıyan esna
 
 Geçen ay yirmi yedi gün çalıştım ve tam bin paket dağıttım. Yani günde ortalama otuz yedi paket. Sistemde görünen mesai süresi ise üç yüz on sekiz saat.
 
+[EKRAN] Magros Market poşeti açılır. İçinden sırayla çıkar: tek bir saç boyası (poşet bomboş, kutu ortada yalnız) → dev kedi kumu → üst üste 5 litrelik sular. Kuryenin gözleri her seferinde büyür.
+
+Peki bu paketlerin içinde ne var? Magros Market'ten ne sipariş edilirse onu götürüyoruz. Bazen koca poşetin içinde sadece bir saç boyası oluyor. Bazen kedi kumu. Bazen de üst üste beş litrelik sular.
+
+[EKRAN] Kantar animasyonu: ibre 25'i geçince kırmızı "STOP" tabelası çıkar, kurye elini kaldırıp gülümser.
+
+Ama bir kuralımız var: yirmi beş kilonun üstünü taşımıyoruz. Biz kuryeyiz, vinç değil!
+
 [EKRAN] Merdiven animasyonu: prim basamakları. Kurye bir basamak çıkar, "+10.000 TL / ay" balonu çıkar.
 
 Kazancım üç parçadan oluşuyor: sabit ücret, paket başı ücret ve prim. Prim basamaklı. Günde birkaç paket fazla yaparsan bir üst basamağa çıkıyorsun. Firmanın tablosuna göre günde otuz yedi yerine otuz sekiz paket yapmak, ayda yaklaşık on bin lira fark demek. Yani o son paket bazen günün en kıymetli paketi!
