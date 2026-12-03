@@ -39,7 +39,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#0d1b3d}
 </head>
 <body>
 <div id="stage">
-  <div id="bg"></div><div id="glow"></div>
+  <div id="bg"></div><div id="glow"></div><div id="cam" style="position:absolute;inset:0;transform-origin:50% 50%"></div><div id="flash" style="position:absolute;inset:0;background:#fff;opacity:0;z-index:70;pointer-events:none"></div><div id="vig" style="position:absolute;inset:0;z-index:69;pointer-events:none;opacity:0;background:radial-gradient(circle,transparent 45%,rgba(200,0,0,.75))"></div>
   <svg width="0" height="0" style="position:absolute">
     <defs>
       <g id="note">
@@ -76,7 +76,7 @@ function pop(el,lt,at,dur=.35,dx=0,dy=0,r=0){const p=lin(lt,at,at+dur);tf(el,p<=
 function slide(el,lt,at,fromX=0,fromY=60,dur=.4){const p=eo(lin(lt,at,at+dur));tf(el,1,fromX*(1-p),fromY*(1-p),0,p);return p;}
 function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);}
 const SC=[];
-function scene(a,b,html,upd,opt={}){const el=document.createElement('div');el.className='scene';el.innerHTML=html;stage.insertBefore(el,document.getElementById('secTag'));SC.push({a,b,el,upd,opt});return el;}
+function scene(a,b,html,upd,opt={}){const el=document.createElement('div');el.className='scene';el.innerHTML=html;document.getElementById('cam').appendChild(el);SC.push({a,b,el,upd,opt});return el;}
 const $=(el,s)=>el.querySelector(s), $$=(el,s)=>[...el.querySelectorAll(s)];
 
 /* ---------- KURYE ---------- */
@@ -149,7 +149,7 @@ function chrome(t){
   } else cnt.style.display='none';
 }
 window.seek=function(t){
-  chrome(t);
+  chrome(t);camera(t);
   for(const s of SC){
     if(t>=s.a&&t<s.b){s.el.style.display='block';const lt=t-s.a,d=s.b-s.a;
       const fi=s.opt.nf?1:clamp(lt/.18),fo=s.opt.nfo?1:clamp((s.b-t)/.18);s.el.style.opacity=Math.min(fi,fo);
@@ -157,25 +157,66 @@ window.seek=function(t){
     } else s.el.style.display='none';
   }
 };
+
+const CAM=[[0.0,.45,1.25,0],[0.1,.5,1,22],[3.35,.5,1.18,30],[5.75,.4,1.12,12],[8.0,.5,1.1,0],[9.0,.6,1,10]];
+const FLASH=[[0.08,.35,.9],[3.35,.3,.8],[5.8,.25,.5],[170.75,.4,.7],[163.35,.25,.4]];
+function camera(t){
+  let z=1,sx=0,sy=0;
+  for(const [a,d,z0,sh] of CAM){if(t>=a&&t<a+d){const p=(t-a)/d;if(z0!==1)z=z0+(1-z0)*eo(p);if(sh){const k=(1-p)*sh;sx+=Math.sin(t*90)*k;sy+=Math.cos(t*77)*k;}}}
+  const cm=document.getElementById('cam');
+  const frz=t>=3.0&&t<3.35;
+  cm.style.transform=`translate(${sx}px,${sy}px) scale(${z})`;
+  cm.style.filter=frz?'grayscale(1) contrast(1.2)':'none';
+  let f=0;for(const [a,d,m] of FLASH){if(t>=a&&t<a+d)f=Math.max(f,m*(1-(t-a)/d));}
+  document.getElementById('flash').style.opacity=f;
+  document.getElementById('vig').style.opacity=(t>=3.35&&t<5.75)?.55+.2*Math.sin(t*8):0;
+}
 function sectionCard(a,b,title,emoji){
   scene(a,b,`<div class="c tag" style="left:960px;top:540px;font-size:150px;padding:20px 70px 34px">${emoji?`<span class="emo">${emoji}</span> `:''}${title}</div>`,
   (lt,d,el)=>{const x=$(el,'.c');const p=eo(lin(lt,0,.4));tf(x,1,-1400*(1-p)+ (lt>d-.35?1600*eio(lin(lt,d-.35,d)):0),0,-3);});
 }
 
 /* =================== 1. GİRİŞ =================== */
-scene(0,3.0,`<div class="c ol green big1" style="left:960px;top:520px;font-size:300px">102.000 TL</div>
-  <svg class="c notes" style="left:960px;top:540px;width:1920px;height:1080px" viewBox="0 0 1920 1080">${Array.from({length:22},(_,i)=>`<use href="#note" class="n"/>`).join('')}</svg>`,
- (lt,d,el)=>{pop($(el,'.big1'),lt,.05,.45);
-  $$(el,'.n').forEach((n,i)=>{const x=rnd(i)*1920,sp=380+rnd(i+9)*300,y=-120-rnd(i+3)*700+lt*sp,r=lt*(60+rnd(i+5)*90)*(i%2?1:-1);n.setAttribute('transform',`translate(${x+Math.sin(lt*2+i)*40} ${y}) rotate(${r}) scale(${1.3+rnd(i+7)})`);});},{nf:true});
-scene(3.0,5.75,`<div class="c ol green b1" style="left:960px;top:300px;font-size:200px">102.000 TL</div>
-  <div class="c" style="left:960px;top:300px;width:900px;height:30px;background:#ff3b30;border:6px solid #fff;border-radius:14px" id="sl"></div>
-  <div class="c ol red b2" style="left:960px;top:690px;font-size:330px">57.000 TL</div>`,
- (lt,d,el)=>{tf($(el,'.b1'),1,0,0,0,1);const s=$(el,'#sl');const p=eo(lin(lt,.1,.45));s.style.width=900*p+'px';tf(s,1,0,0,-7);pop($(el,'.b2'),lt,.35,.45);});
-scene(5.75,8.0,`<div class="c ol gold q" style="left:820px;top:520px;font-size:280px">45.000 TL</div><div class="c ol red qm" style="left:1520px;top:500px;font-size:420px">?</div>${C('sus','helmet',1640,830,420)}`,
- (lt,d,el)=>{pop($(el,'.q'),lt,0);const qm=$(el,'.qm');pop(qm,lt,.25,.4,0,0,Math.sin(lt*6)*8);slide($(el,'.kur'),lt,.3,300,0);});
-scene(8.0,11.0,`${C('happy','down',560,600,620)}<div class="c rec" style="left:1180px;top:200px;width:520px;transform-origin:50% 0"><div class="card inter" style="font-size:40px;line-height:1.7;border-radius:10px;padding:30px 40px;overflow:hidden;height:100%">
-  <div style="font-family:Anton;font-size:56px">HAKEDİŞ · EKİM</div>Sabit ....... 46.982<br>Paket başı .. 27.383<br>Prim ........ 27.840<br>KDV ......... 20.430<br>Vergi ....... ?<br>Bağ-Kur ..... ?<br>Benzin ...... ?<br>...</div></div>`,
- (lt,d,el)=>{slide($(el,'.kur'),lt,0,-200,0);const r=$(el,'.rec');const p=eo(lin(lt,.4,1.6));r.style.height=(60+700*p)+'px';r.style.transform='translate(-50%,0)';});
+const NOTES=24;
+scene(0,5.75,`<div class="c tag gt" style="left:620px;top:200px;font-size:64px">GEÇEN AY HAKEDİŞİM</div>
+  <div class="c ol green big1" style="left:620px;top:420px;font-size:250px">102.000 TL</div>
+  <div class="c slash" style="left:620px;top:420px;width:0;height:34px;background:#ff3b30;border:7px solid #fff;border-radius:16px"></div>
+  <div class="c ol red big2" style="left:600px;top:680px;font-size:250px">57.000 TL</div>
+  <div class="c stamp" style="left:600px;top:930px;font-size:76px;color:#ff3b30;border:10px solid #ff3b30;border-radius:18px;padding:0 28px 6px;background:rgba(255,255,255,.9)">CEBİME KALAN</div>
+  <svg class="c sp" style="left:620px;top:420px;width:1300px;height:500px" viewBox="-650 -250 1300 500">${Array.from({length:14},(_,i)=>`<g class="spk"><path d="M0 -26 L7 -7 L26 0 L7 7 L0 26 L-7 7 L-26 0 L-7 -7Z" fill="#ffe680"/></g>`).join('')}</svg>
+  <div class="c ku" style="left:1500px;top:640px;width:620px;height:740px"></div>
+  <svg class="c notes" style="left:960px;top:540px;width:1920px;height:1080px" viewBox="0 0 1920 1080">${Array.from({length:NOTES},(_,i)=>`<use href="#note" class="n"/>`).join('')}</svg>`,
+ (lt,d,el,t)=>{
+  pop($(el,'.gt'),lt,.0,.35,0,0,-3);if(t>=3.35)$(el,'.gt').style.opacity=1-lin(t,3.35,3.6);
+  const b1=$(el,'.big1');
+  if(t<3.35){pop(b1,lt,.08,.4);} else {const p=eo(lin(t,3.35,3.8));tf(b1,1-.3*p,0,-150*p,0,1-.35*p);}
+  const sl=$(el,'.slash');sl.style.width=(760*eo(lin(t,3.4,3.7)))+'px';tf(sl,1-.3*eo(lin(t,3.35,3.8)),0,-150*eo(lin(t,3.35,3.8)),-8);
+  const b2=$(el,'.big2');b2.style.display=t>=3.35?'block':'none';if(t>=3.35)pop(b2,t-3.35,0,.35,0,0,Math.sin(t*20)*(t<4?3:0));
+  const st=$(el,'.stamp');st.style.display=t>=4.1?'block':'none';if(t>=4.1){const p=lin(t,4.1,4.3);tf(st,3-2*eo(p),0,0,-12,p);}
+  $$(el,'.spk').forEach((g,i)=>{const x=(rnd(i+20)-.5)*1200,y=(rnd(i+40)-.5)*420,ph=rnd(i+60)*6;const s=Math.max(0,Math.sin(t*5+ph))*(t<3.0?1:0)*(lt>.3?1:0);g.setAttribute('transform',`translate(${x} ${y}) scale(${s}) rotate(${t*90})`);});
+  const ku=$(el,'.ku');const e=t<3.0?'star':(t<3.35?'happy':'shock');const ps=t<3.0?'up':'helmet';
+  if(ku.dataset.e!==e){ku.innerHTML=courier(e,ps,e==='shock'?sweat:'');ku.dataset.e=e;}
+  if(t<3.0){const p=lin(lt,.15,.6);tf(ku,p>0?back(p):.001,0,-Math.abs(Math.sin(t*6))*40,0,p>0?1:0);}
+  else if(t<3.35){tf(ku,1,0,0,0,1);} else {tf(ku,1+.06*Math.sin(t*12)*Math.exp(-(t-3.35)*2),Math.sin(t*60)*Math.max(0,4-(t-3.35)*4),0);}
+  $$(el,'.n').forEach((n,i)=>{let x,y,r,s=1.2+rnd(i+7);
+    const sp=420+rnd(i+9)*320;
+    if(t<3.35){const T=Math.min(t,3.0);x=rnd(i)*1920+Math.sin(T*2+i)*40;y=-150-rnd(i+3)*900+T*sp;r=T*(60+rnd(i+5)*90)*(i%2?1:-1);}
+    else {const T=3.0;const x0=rnd(i)*1920+Math.sin(T*2+i)*40,y0=-150-rnd(i+3)*900+T*sp;const k=t-3.35;
+      x=x0+(rnd(i+11)-.3)*900*k;y=y0-(700+rnd(i+13)*600)*k*k*.8-300*k;r=(i%2?1:-1)*(200*k)+T*60;}
+    n.setAttribute('href',t>=3.35?'#wnote':'#note');n.setAttribute('transform',`translate(${x} ${y}) rotate(${r}) scale(${s})`);});
+ },{nf:true});
+scene(5.75,8.0,`<div class="c ol gold q" style="left:960px;top:260px;font-size:230px">45.000 TL</div>
+  <div class="c ol red q2" style="left:960px;top:470px;font-size:140px">NEREYE GİTTİ?</div>
+  ${['🏛️','⛽','🧾','🔧','📱'].map(e=>`<div class="c orb" style="left:960px;top:760px;text-align:center"><div class="emo" style="font-size:150px;filter:blur(7px)">${e}</div><div class="ols red" style="font-size:90px;margin-top:-80px">?</div></div>`).join('')}
+  ${C('sus','helmet',1700,840,380)}`,
+ (lt,d,el,t)=>{pop($(el,'.q'),lt,0,.3);pop($(el,'.q2'),lt,.25,.35,0,0,Math.sin(t*14)*3);
+  $$(el,'.orb').forEach((o,i)=>{const a=t*1.6+i*2*Math.PI/5;const p=lin(lt,.3+i*.1,.6+i*.1);tf(o,p>0?back(p):.001,Math.cos(a)*560,Math.sin(a)*130,0,p>0?1:0);});
+  slide($(el,'.kur'),lt,.2,300,0);});
+scene(8.0,11.0,`${C('happy','down',420,620,620)}
+  <div class="c rec" style="left:1150px;top:120px;width:640px;transform-origin:50% 0"><div class="card inter" style="font-size:42px;line-height:1.65;border-radius:10px;padding:30px 44px;overflow:hidden;height:100%;background:repeating-linear-gradient(#fff 0 64px,#f3f5fa 64px 128px)">
+  <div style="font-family:Anton;font-size:60px">🧾 HAKEDİŞ · EKİM</div>Sabit ......... 46.982<br>Paket başı ... 27.383<br>Prim ......... 27.840<br>KDV .......... 20.430<br>Vergi ........ <b style="color:#e0362c">?</b><br>Bağ-Kur ...... <b style="color:#e0362c">?</b><br>Benzin ....... <b style="color:#e0362c">?</b><br>Bakım ........ <b style="color:#e0362c">?</b><br>Telefon ...... <b style="color:#e0362c">?</b></div></div>
+  <div class="c tag tt" style="left:1150px;top:1010px;font-size:70px">TEK TEK AÇIYORUM 👇</div>`,
+ (lt,d,el,t)=>{slide($(el,'.kur'),lt,0,-250,0,.3);const r=$(el,'.rec');const p=eo(lin(lt,.25,1.1));r.style.height=(70+780*p)+'px';r.style.transform=`translate(-50%,0) rotate(${(1-p)*-4}deg)`;pop($(el,'.tt'),lt,1.1,.35,0,Math.sin(t*6)*6);});
 scene(11.0,17.1,`<div class="c ol gold logo" style="left:620px;top:330px;font-size:190px">PALET TAXI</div>
   <div class="c tag t2" style="left:620px;top:520px;font-size:70px">MAGROS HEMEN KURYESİ</div>
   <div class="c sc" style="left:640px;top:810px;width:620px;height:380px">${scooter}</div>
