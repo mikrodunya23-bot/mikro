@@ -224,13 +224,15 @@ Beğenmeyi ve abone olmayı unutmayın. Son bir şey: hiçbir paket canınızdan
 Bir kurye ayda 100 bin TL kazanır mı? Kazanıyor, ama cebine ne kadar kalıyor? Gerçek bir aylık hakediş üzerinden vergi, Bağ-Kur, benzin, bakım ve tüm masrafları tek tek hesapladık.
 
 00:00 Giriş
-00:30 Çalışma düzenim
-01:25 Faturayı açıyoruz
-02:05 Masraflar
-03:15 Cebe ne kalıyor?
-03:55 Müşteri halleri
-04:45 Avantajlar ve zorluklar
-05:20 Siz olsanız yapar mıydınız?
+00:28 Çalışma düzenim
+01:30 Hakediş
+01:57 Masraflar
+02:42 Cebe ne kalıyor?
+03:16 Müşteri halleri
+04:03 Avantajlar ve zorluklar
+04:27 Siz olsanız yapar mıydınız?
+
+(Kopyalamaya hazır güncel metin: youtube.md)
 
 *Videodaki rakamlar kişisel deneyimdir; bölgeye, paket sayısına ve vergi durumuna göre değişir. Vergi konusunda mali müşavirinize danışın.*
 
