@@ -90,6 +90,9 @@
     calm: { lid: 0.3, bi: -4, bo: 0, mouth: "smile" },
     sleepy: { lid: 0.7, bi: -2, bo: 0, mouth: "neutral" },
     tired: { lid: 0.5, bi: -18, bo: 8, mouth: "flat" },
+    shut: { lid: 1.0, bi: 16, bo: -4, mouth: "flat" },
+    shutTalk: { lid: 1.0, bi: 8, bo: -2, mouth: "talk" },
+    shutFear: { lid: 1.0, bi: -14, bo: 6, mouth: "gasp" },
     shout: { round: true, bi: -10, bo: -14, mouth: "shout" },
   };
 

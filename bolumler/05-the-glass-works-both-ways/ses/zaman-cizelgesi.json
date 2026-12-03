@@ -1,0 +1,187 @@
+{
+ "total": 60.72,
+ "segments": [
+  {
+   "id": "01",
+   "who": "nar",
+   "text": "Don't look. Don't look. Don't look.",
+   "start": 0.9,
+   "end": 3.347
+  },
+  {
+   "id": "02",
+   "who": "nar",
+   "text": "You squeeze your eyes shut.",
+   "start": 3.697,
+   "end": 5.156
+  },
+  {
+   "id": "03",
+   "who": "nar",
+   "text": "Your heart is pounding.",
+   "start": 5.306,
+   "end": 6.868
+  },
+  {
+   "id": "04",
+   "who": "nar",
+   "text": "Then you hear his voice. Your voice.",
+   "start": 7.168,
+   "end": 10.386
+  },
+  {
+   "id": "05",
+   "who": "nar",
+   "text": "Coming from every wall.",
+   "start": 10.536,
+   "end": 11.949
+  },
+  {
+   "id": "06",
+   "who": "twin",
+   "text": "Open your eyes. It doesn't hurt.",
+   "start": 12.249,
+   "end": 14.975
+  },
+  {
+   "id": "07",
+   "who": "twin",
+   "text": "They'll never love you like they love me. I never make mistakes.",
+   "start": 15.125,
+   "end": 18.871
+  },
+  {
+   "id": "08",
+   "who": "nar",
+   "text": "You feel your way along the glass.",
+   "start": 19.271,
+   "end": 21.371
+  },
+  {
+   "id": "09",
+   "who": "nar",
+   "text": "Cold. Smooth. Endless.",
+   "start": 21.521,
+   "end": 24.549
+  },
+  {
+   "id": "10",
+   "who": "nar",
+   "text": "Then your fingers find something.",
+   "start": 24.849,
+   "end": 26.487
+  },
+  {
+   "id": "11",
+   "who": "nar",
+   "text": "A crack.",
+   "start": 26.637,
+   "end": 27.476
+  },
+  {
+   "id": "12",
+   "who": "nar",
+   "text": "And through it... a whisper. The real you. From tomorrow.",
+   "start": 27.876,
+   "end": 33.777
+  },
+  {
+   "id": "13",
+   "who": "tom",
+   "text": "The glass works both ways!",
+   "start": 33.977,
+   "end": 36.258
+  },
+  {
+   "id": "14",
+   "who": "tom",
+   "text": "If he looks into the mirror with you... we switch back.",
+   "start": 36.408,
+   "end": 39.901
+  },
+  {
+   "id": "15",
+   "who": "tom",
+   "text": "Make him look!",
+   "start": 40.051,
+   "end": 41.254
+  },
+  {
+   "id": "16",
+   "who": "nar",
+   "text": "You keep your eyes closed.",
+   "start": 41.704,
+   "end": 43.752
+  },
+  {
+   "id": "17",
+   "who": "nar",
+   "text": "And you say...",
+   "start": 43.902,
+   "end": 44.83
+  },
+  {
+   "id": "18",
+   "who": "main",
+   "text": "Fine. You win.",
+   "start": 44.98,
+   "end": 46.463
+  },
+  {
+   "id": "19",
+   "who": "main",
+   "text": "But you have to look me in the eyes.",
+   "start": 46.613,
+   "end": 48.329
+  },
+  {
+   "id": "20",
+   "who": "nar",
+   "text": "Footsteps.",
+   "start": 48.829,
+   "end": 49.699
+  },
+  {
+   "id": "21",
+   "who": "nar",
+   "text": "He steps closer.",
+   "start": 50.049,
+   "end": 51.785
+  },
+  {
+   "id": "22",
+   "who": "nar",
+   "text": "Closer.",
+   "start": 51.935,
+   "end": 53.402
+  },
+  {
+   "id": "23",
+   "who": "nar",
+   "text": "You can feel his breath.",
+   "start": 53.702,
+   "end": 55.184
+  },
+  {
+   "id": "24",
+   "who": "twin",
+   "text": "Deal.",
+   "start": 55.634,
+   "end": 56.255
+  },
+  {
+   "id": "25",
+   "who": "nar",
+   "text": "he whispers.",
+   "start": 56.355,
+   "end": 57.108
+  },
+  {
+   "id": "26",
+   "who": "nar",
+   "text": "And you open your eyes.",
+   "start": 57.408,
+   "end": 58.915
+  }
+ ]
+}
