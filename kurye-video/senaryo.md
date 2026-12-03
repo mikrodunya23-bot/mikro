@@ -1,6 +1,6 @@
 # KURYELİKTE 102 BİN HAKEDİŞ, CEBİME KALAN 57 BİN!
 
-Süre: yaklaşık 5,5–6 dakika · Tarz: animasyon, yüz yok, ElevenLabs seslendirme
+Süre: yaklaşık 5 dakika · Tarz: animasyon, yüz yok · Ses: ElevenLabs "Mert" (eleven_v3, heyecanlı/aksiyonlu anlatım)
 İsimler: Paket Taxi → **Palet Taxi** · Migros → **Magros** · Migros Hemen → **Magros Hemen**
 
 ---
@@ -54,9 +54,13 @@ Seslendirme metni ElevenLabs'e olduğu gibi yapıştırılabilir. Rakamlar doğr
 
 ### 1. GİRİŞ (0:00–0:30)
 
-[EKRAN] Siyah ekran → "102.000 TL" büyük, yeşil, para yağmuru animasyonu.
+[EKRAN] KANCA: Siyah ekran, spot ışığı. "AYDA" → "100.000 TL" (darbe + flaş) → "KAZANIYORUM!" · Işık kırmızıya döner: "AMA CEBİME…" → dev kırmızı "NE KALIYOR?!" (bas vuruşu, sarsıntı, soru işaretleri)
 
-Geçen ay yüz iki bin lira hakediş aldım.
+Ayda **YÜZ BİN** lira kazanıyorum! Ama cebime… **NE KALIYOR?!**
+
+[EKRAN] Kamera vuruşu + flaş → "GEÇEN AY HAKEDİŞİM 102.000 TL", para yağmuru, yıldız gözlü kurye.
+
+Geçen ay hakedişim tam… yüz iki bin lira!
 
 [EKRAN] Rakam küçülerek "57.000 TL"ye dönüşür, renk kırmızıya geçer.
 
