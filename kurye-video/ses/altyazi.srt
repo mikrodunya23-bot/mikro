@@ -3,7 +3,7 @@
 Ayda 100 bin lira kazanıyorum ama cebime
 
 2
-00:00:03,280 --> 00:00:04,010
+00:00:03,300 --> 00:00:04,010
 ne kalıyor?
 
 3
@@ -39,7 +39,7 @@ Bugün çalışma saatlerimi, paket sayımı,
 kazancımı ve masraflarımı gerçek bir hak
 
 11
-00:00:25,040 --> 00:00:26,380
+00:00:25,040 --> 00:00:26,370
 ediş üzerinden anlatacağım.
 
 12
@@ -151,11 +151,11 @@ basamağa çıkıyorsun.
 Firmanın tablosuna göre günde 37 yerine
 
 39
-00:01:22,140 --> 00:01:25,400
+00:01:22,140 --> 00:01:25,380
 38 paket yapmak ayda yaklaşık 10 bin lira
 
 40
-00:01:25,420 --> 00:01:26,130
+00:01:25,400 --> 00:01:26,130
 fark demek.
 
 41
@@ -211,7 +211,7 @@ yatırıyor, kalanını da biz yatırıyoruz.
 Yani gerçek kazancımız 102 bin.
 
 54
-00:01:55,180 --> 00:01:57,210
+00:01:55,180 --> 00:01:57,230
 Ve şimdi masraflar başlıyor.
 
 55
@@ -331,7 +331,7 @@ Yani asgari ücretin iki katı kazanıyorum
 ama çok daha uzun çalışarak, kendi motorumla
 
 84
-00:03:07,600 --> 00:03:09,350
+00:03:07,580 --> 00:03:09,350
 ve bütün riski üstlenerek.
 
 85
@@ -379,7 +379,7 @@ Bazen adres tarifine sadece "ev" yazıyorlar.
 Tamam abi, zaten eve getiriyoruz.
 
 96
-00:03:33,700 --> 00:03:34,550
+00:03:33,720 --> 00:03:34,550
 Ama hangi ev?
 
 97
@@ -447,7 +447,7 @@ Yani emeğinin karşılığını görüyorsun.
 Öğle yemeği veriliyor.
 
 113
-00:04:12,460 --> 00:04:13,770
+00:04:12,460 --> 00:04:13,790
 Çantayı da firma veriyor.
 
 114
@@ -475,57 +475,61 @@ Ama sonunda seni bekleyen şey pit stop
 değil, benzin istasyonu.
 
 120
-00:04:27,680 --> 00:04:31,100
+00:04:27,700 --> 00:04:31,160
 Peki siz olsanız ayda 27 gün, günde 12
 
 121
-00:04:31,120 --> 00:04:33,620
+00:04:31,180 --> 00:04:33,600
 saat çalışıp 57 bin lira kazanmak ister
 
 122
-00:04:33,640 --> 00:04:34,190
+00:04:33,620 --> 00:04:34,170
 miydiniz?
 
 123
-00:04:34,360 --> 00:04:35,230
+00:04:34,300 --> 00:04:35,230
 Yorumlara yazın.
 
 124
-00:04:35,420 --> 00:04:37,600
+00:04:35,300 --> 00:04:37,500
 Bir sonraki videoda başka kurye firmalarını
 
 125
-00:04:37,620 --> 00:04:40,220
+00:04:37,520 --> 00:04:40,100
 karşılaştırabiliriz ya da başımızdan geçen
 
 126
-00:04:40,240 --> 00:04:43,050
+00:04:40,120 --> 00:04:42,870
 komik olayları, ilginç müşterileri anlatabiliriz.
 
 127
-00:04:43,240 --> 00:04:45,190
-Ne izlemek istediğinizi yorumlara yazın.
+00:04:43,020 --> 00:04:44,850
+Sizce sıradaki video ne olsun?
 
 128
-00:04:45,400 --> 00:04:47,780
-Belki bir sonraki videonun konusu sizin
+00:04:44,980 --> 00:04:46,170
+Hemen yorumlara yazın.
 
 129
-00:04:47,800 --> 00:04:48,610
-yorumunuz olur.
+00:04:46,280 --> 00:04:48,600
+Belki bir sonraki videonun konusu sizin
 
 130
-00:04:48,880 --> 00:04:50,930
-Beğenmeyi ve abone olmayı unutmayın.
+00:04:48,620 --> 00:04:49,430
+yorumunuz olur.
 
 131
-00:04:51,260 --> 00:04:53,940
-Son bir şey: Hiçbir paket canınızdan değerli
+00:04:49,640 --> 00:04:51,790
+Beğenmeyi ve abone olmayı unutmayın.
 
 132
-00:04:53,960 --> 00:04:57,060
-değil. Herkese kazasız belasız, bol kazançlı
+00:04:52,060 --> 00:04:54,600
+Son bir şey: Hiçbir paket canınızdan değerli
 
 133
-00:04:57,080 --> 00:04:57,530
+00:04:54,620 --> 00:04:57,660
+değil. Herkese kazasız belasız, bol kazançlı
+
+134
+00:04:57,680 --> 00:04:58,090
 günler.

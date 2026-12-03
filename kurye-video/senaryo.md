@@ -206,7 +206,7 @@ Bazen paket yetiştirirken kendini Formula 1 pilotu sanıyorsun. Ama sonunda sen
 
 Peki siz olsanız, ayda yirmi yedi gün, günde on iki saat çalışıp elli yedi bin lira kazanmak ister miydiniz? Yorumlara yazın.
 
-Bir sonraki videoda başka kurye firmalarını karşılaştırabiliriz. Ya da başımızdan geçen komik olayları, ilginç müşterileri anlatabiliriz. Ne izlemek istediğinizi yorumlara yazın. Belki bir sonraki videonun konusu sizin yorumunuz olur!
+Bir sonraki videoda başka kurye firmalarını karşılaştırabiliriz. Ya da başımızdan geçen komik olayları, ilginç müşterileri anlatabiliriz. Sizce sıradaki video ne olsun? Hemen yorumlara yazın! Belki bir sonraki videonun konusu sizin yorumunuz olur!
 
 [EKRAN] Beğen + Abone ol animasyonu.
 
