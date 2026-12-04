@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Bangers"; src: url("../../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin.woff2") format("woff2"); }
+html,body{margin:0;background:#000}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Bangers",sans-serif;background:#0d1430}
+#s svg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.shade{position:absolute;inset:0}
+.brand{position:absolute;left:0;right:0;text-align:center}
+.brand span{display:inline-block;background:#16121c;color:#ffd84a;border:5px solid #ffd84a;font-size:46px;letter-spacing:10px;padding:8px 26px 4px}
+.tag{position:absolute;transform:rotate(-4deg);background:#e83b2e;color:#fff;border:6px solid #16121c;box-shadow:8px 8px 0 #16121c;font-size:58px;letter-spacing:4px;padding:10px 26px 4px}
+.title{position:absolute;left:50px;right:50px;text-align:center;line-height:.92}
+.title b{display:block;font-weight:normal;color:#ffd84a;font-size:150px;-webkit-text-stroke:11px #16121c;paint-order:stroke fill;text-shadow:12px 12px 0 #16121c;letter-spacing:4px}
+.title b.w{color:#fff;font-size:112px}
+.part{position:absolute;left:0;right:0;text-align:center}
+.part span{display:inline-block;background:#ffd84a;color:#16121c;border:6px solid #16121c;box-shadow:10px 10px 0 #16121c;font-size:60px;letter-spacing:4px;padding:12px 34px 6px;transform:rotate(-2deg)}
+.tap{position:absolute;left:0;right:0;text-align:center;color:#fff;font-size:44px;letter-spacing:5px}
+.tap i{font-style:normal;color:#ffd84a}
+</style></head><body><div id="s"></div>
+<script src="../../../01-what-if-you-met-yourself/comic/assets/comic.js"></script><script src="../comic_ep6.js"></script>
+<script>
+const q=new URLSearchParams(location.search), mode=q.get('m');
+const s=document.getElementById('s');
+if(mode==='story'){
+ s.innerHTML='<svg data-art="hundred" style="transform:scale(1.05)"></svg><div class="shade" style="background:linear-gradient(180deg,rgba(10,8,24,.88) 0%,rgba(10,8,24,.2) 22%,rgba(10,8,24,.2) 46%,rgba(10,8,24,.94) 66%,rgba(10,8,24,.97) 100%)"></div>'+
+ '<div class="brand" style="top:250px"><span>MICROVERSE</span></div><div class="tag" style="top:350px;left:60px;font-size:54px">SEASON FINALE IS HERE!</div>'+
+ '<div class="title" style="top:1130px"><b class="w">STILL</b><b>SMILING...</b></div>'+
+ '<div class="part" style="top:1490px"><span>WHAT IF YOU MET YOURSELF? · 6/6</span></div>'+
+ '<div class="tap" style="top:1612px"><i>▼</i> TAP THE LINK TO WATCH <i>▼</i></div>';
+} else {
+ s.innerHTML='<svg data-art="coverMirror" style="transform:scale(1.0)"></svg><div class="shade" style="background:radial-gradient(ellipse at 50% 45%,rgba(8,8,20,0) 38%,rgba(8,8,20,.75) 90%)"></div>'+
+ '<div class="tag" style="top:300px;left:90px;font-size:64px">SEASON FINALE</div>'+
+ '<div class="title" style="top:1200px"><b class="w" style="font-size:116px">WHO WALKS</b><b style="font-size:190px">OUT?</b></div>'+
+ '<div class="part" style="top:1505px"><span style="font-size:52px">PART 6 · STILL SMILING</span></div>';
+}
+Comic.drawAll(document); document.fonts.ready.then(()=>window.__ready=true);
+</script></body></html>

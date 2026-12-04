@@ -154,6 +154,12 @@
       s += head("biz", "creepy", { t: "translate(540 1000) scale(2.9)", lip: "x", light: "left" }) + tint(CYAN, 0.14) + tint(VIOLET, 0.08) + `</g>`;
       return s;
     },
+    coverMirror(rand) {
+      // kapak: çatlak aynada korkmuş yüz (finali ele vermez)
+      let s = rect(0, 0, 1080, 1920, "#0a0e20") + rect(80, 140, 920, 1640, "#3a4a7a", 12) + rect(96, 156, 888, 1608, "#6a8ac0", 0);
+      s += head("biz", "scared", { t: "translate(540 760) scale(2.3)", lip: "x", light: "left" }) + tint(CYAN, 0.12);
+      return s + cracks(1, "#ffffff");
+    },
     theEnd(rand) {
       let s = rect(0, 0, 1080, 1920, "#0b0f2a") + speedLines(rand, 540, 860, "#151c44", 60) + dots(0, 0, 1080, 1920, 0.1, true);
       s += `<text x="540" y="760" text-anchor="middle" font-family="Bangers" font-size="96" fill="#ffffff" stroke="${INK}" stroke-width="8" paint-order="stroke" letter-spacing="4">WHAT IF YOU MET YOURSELF?</text>`;
