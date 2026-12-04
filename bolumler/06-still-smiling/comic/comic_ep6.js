@@ -160,6 +160,17 @@
       s += head("biz", "scared", { t: "translate(540 760) scale(2.3)", lip: "x", light: "left" }) + tint(CYAN, 0.12);
       return s + cracks(1, "#ffffff");
     },
+    coverDuel(rand) {
+      // kapak: çatlağın iki yanında yüz yüze iki aynı adam
+      const l = nid("cl"), r = nid("cr");
+      let s = `<defs><clipPath id="${l}"><path d="M 0,0 L 560,0 L 500,520 L 590,900 L 510,1300 L 570,1920 L 0,1920 Z"/></clipPath><clipPath id="${r}"><path d="M 560,0 L 1080,0 L 1080,1920 L 570,1920 L 510,1300 L 590,900 L 500,520 Z"/></clipPath></defs>`;
+      s += `<g clip-path="url(#${l})">${rect(0, 0, 1080, 1920, "#10265a")}${speedLines(rand, 300, 900, "#183476", 50)}${head("biz", "determined", { t: "translate(330 880) scale(2.2)", lip: "x", light: "right", e: { look: [16, 0] } })}${tint(BLUE, 0.14)}</g>`;
+      s += `<g clip-path="url(#${r})">${rect(0, 0, 1080, 1920, "#2e1258")}${speedLines(rand, 780, 900, "#42207a", 50)}${head("biz", "creepy", { t: "translate(760 880) scale(2.2)", lip: "x", light: "left", e: { look: [-16, 0] } })}${tint(VIOLET, 0.16)}</g>`;
+      s += line("M 560,0 L 500,520 L 590,900 L 510,1300 L 570,1920", 26, CYAN, 'opacity="0.5"') + line("M 560,0 L 500,520 L 590,900 L 510,1300 L 570,1920", 10, "#ffffff");
+      s += line("M 500,520 L 380,600", 6, "#ffffff") + line("M 590,900 L 720,860", 6, "#ffffff") + line("M 510,1300 L 400,1380", 6, "#ffffff");
+      for (let i = 0; i < 14; i++) { const x = 380 + rand() * 320, y = 300 + rand() * 1300; s += pth(`M ${x},${y} l ${18 + rand() * 30},${-14 - rand() * 20} l ${8 + rand() * 18},${30 + rand() * 30} Z`, "#dff6ff", 4); }
+      return s;
+    },
     theEnd(rand) {
       let s = rect(0, 0, 1080, 1920, "#0b0f2a") + speedLines(rand, 540, 860, "#151c44", 60) + dots(0, 0, 1080, 1920, 0.1, true);
       s += `<text x="540" y="760" text-anchor="middle" font-family="Bangers" font-size="96" fill="#ffffff" stroke="${INK}" stroke-width="8" paint-order="stroke" letter-spacing="4">WHAT IF YOU MET YOURSELF?</text>`;
