@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Bangers"; src: url("../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin.woff2") format("woff2"); }
+html,body{margin:0;background:#000}
+#s{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:"Bangers",sans-serif}
+#s svg{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.t{position:absolute;left:70px;top:150px;width:900px}
+.t b{display:block;font-weight:normal;line-height:.9;-webkit-text-stroke:14px #16121c;paint-order:stroke fill;text-shadow:14px 14px 0 #16121c;letter-spacing:4px}
+.w{color:#fff;font-size:170px}.y{color:#ffd84a;font-size:200px}
+.tag{position:absolute;left:80px;top:790px;background:#e83b2e;color:#fff;border:8px solid #16121c;box-shadow:12px 12px 0 #16121c;font-size:100px;letter-spacing:5px;padding:12px 40px 4px;transform:rotate(-3deg)}
+.brand{position:absolute;left:84px;top:70px;background:#16121c;color:#ffd84a;border:5px solid #ffd84a;font-size:44px;letter-spacing:10px;padding:6px 22px 2px}
+</style></head><body><div id="s"><svg data-art="ytThumb"></svg>
+<div class="brand">MICROVERSE</div>
+<div class="t"><b class="w">WHAT IF YOU</b><b class="y">MET</b><b class="y">YOURSELF?</b></div>
+<div class="tag">FULL SEASON</div></div>
+<script src="../../01-what-if-you-met-yourself/comic/assets/comic.js"></script>
+<script>
+const L=Comic.lib, {INK,G,pth,line,rect,dots,nid,head,speedLines}=L;
+L.PANELS.ytThumb=function(rand){
+  const l=nid("l"), r=nid("r"), Z="M 1330,0 L 1270,300 L 1360,560 L 1280,820 L 1340,1080";
+  let s='<defs><clipPath id="'+l+'"><path d="M 0,0 L 1330,0 L 1270,300 L 1360,560 L 1280,820 L 1340,1080 L 0,1080 Z"/></clipPath><clipPath id="'+r+'"><path d="M 1330,0 L 1920,0 L 1920,1080 L 1340,1080 L 1280,820 L 1360,560 L 1270,300 Z"/></clipPath></defs>';
+  s+='<g clip-path="url(#'+l+')">'+rect(0,0,1920,1080,"#0f2456")+speedLines(rand,1050,560,"#17336f",70)+dots(0,0,1920,1080,0.08,true)+head("biz","determined",{t:"translate(1060 600) scale(2.05)",lip:"x",light:"right",e:{look:[16,0]}})+rect(0,0,1920,1080,"#3fa8ff",0,'opacity="0.12"')+'</g>';
+  s+='<g clip-path="url(#'+r+')">'+rect(0,0,1920,1080,"#2e1258")+speedLines(rand,1600,560,"#44207e",60)+head("biz","creepy",{t:"translate(1600 600) scale(2.05)",lip:"x",light:"left",e:{look:[-16,0]}})+rect(0,0,1920,1080,"#b05cff",0,'opacity="0.16"')+'</g>';
+  s+=line(Z,30,"#5fe0ff",'opacity="0.55"')+line(Z,12,"#ffffff")+line("M 1270,300 L 1150,360",7,"#ffffff")+line("M 1360,560 L 1480,520",7,"#ffffff")+line("M 1280,820 L 1170,880",7,"#ffffff");
+  for(let i=0;i<16;i++){const x=1150+rand()*360,y=60+rand()*960; s+=pth("M "+x+","+y+" l "+(18+rand()*30)+","+(-14-rand()*20)+" l "+(8+rand()*18)+","+(30+rand()*30)+" Z","#dff6ff",4);}
+  // yazı alanını okunur kılmak için sol tarafı karart
+  return s+'<defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#05070f" stop-opacity="0.85"/><stop offset="0.3" stop-color="#05070f" stop-opacity="0.5"/><stop offset="0.41" stop-color="#05070f" stop-opacity="0"/></linearGradient></defs><rect x="0" y="0" width="1920" height="1080" fill="url(#fade)"/>';
+};
+const sv=document.querySelector('svg'); Comic.draw(sv); sv.setAttribute('viewBox','0 0 1920 1080');
+document.fonts.ready.then(()=>window.__ready=true);
+</script></body></html>
