@@ -1,0 +1,222 @@
+{
+ "total": 68.74,
+ "segments": [
+  {
+   "id": "01",
+   "who": "nar",
+   "text": "For one second... there are two of you in every mirror.",
+   "start": 0.7,
+   "end": 5.352
+  },
+  {
+   "id": "02",
+   "who": "nar",
+   "text": "Then a hundred.",
+   "start": 5.552,
+   "end": 7.433
+  },
+  {
+   "id": "03",
+   "who": "nar",
+   "text": "Then a thousand.",
+   "start": 7.583,
+   "end": 8.699
+  },
+  {
+   "id": "04",
+   "who": "nar",
+   "text": "And every reflection... is screaming.",
+   "start": 8.899,
+   "end": 12.175
+  },
+  {
+   "id": "05",
+   "who": "nar",
+   "text": "He realizes it too late.",
+   "start": 12.475,
+   "end": 14.11
+  },
+  {
+   "id": "06",
+   "who": "twin",
+   "text": "No... NO!",
+   "start": 14.26,
+   "end": 16.338
+  },
+  {
+   "id": "07",
+   "who": "nar",
+   "text": "The glass begins to crack.",
+   "start": 16.638,
+   "end": 18.581
+  },
+  {
+   "id": "08",
+   "who": "nar",
+   "text": "Behind it, you see him. The real you from tomorrow.",
+   "start": 18.731,
+   "end": 22.296
+  },
+  {
+   "id": "09",
+   "who": "nar",
+   "text": "Pressing his hands against the mirror.",
+   "start": 22.446,
+   "end": 24.087
+  },
+  {
+   "id": "10",
+   "who": "nar",
+   "text": "You grab your twin's arm.",
+   "start": 24.287,
+   "end": 25.682
+  },
+  {
+   "id": "11",
+   "who": "nar",
+   "text": "And pull him into the glass.",
+   "start": 25.832,
+   "end": 27.38
+  },
+  {
+   "id": "12",
+   "who": "nar",
+   "text": "CRASH.",
+   "start": 27.48,
+   "end": 28.201
+  },
+  {
+   "id": "13",
+   "who": "nar",
+   "text": "Darkness.",
+   "start": 28.401,
+   "end": 29.494
+  },
+  {
+   "id": "14",
+   "who": "nar",
+   "text": "You wake up in your bed.",
+   "start": 30.794,
+   "end": 32.548
+  },
+  {
+   "id": "15",
+   "who": "nar",
+   "text": "Same room. Same sheets. Same morning light.",
+   "start": 32.698,
+   "end": 36.363
+  },
+  {
+   "id": "16",
+   "who": "nar",
+   "text": "You walk into the kitchen.",
+   "start": 36.663,
+   "end": 38.198
+  },
+  {
+   "id": "17",
+   "who": "nar",
+   "text": "Your mother smiles.",
+   "start": 38.348,
+   "end": 39.633
+  },
+  {
+   "id": "18",
+   "who": "mom",
+   "text": "Good morning, sweetheart.",
+   "start": 39.783,
+   "end": 41.357
+  },
+  {
+   "id": "19",
+   "who": "nar",
+   "text": "She knows you.",
+   "start": 41.657,
+   "end": 42.716
+  },
+  {
+   "id": "20",
+   "who": "nar",
+   "text": "They all know you.",
+   "start": 42.866,
+   "end": 44.402
+  },
+  {
+   "id": "21",
+   "who": "nar",
+   "text": "It's over.",
+   "start": 44.602,
+   "end": 45.886
+  },
+  {
+   "id": "22",
+   "who": "nar",
+   "text": "You go to the bathroom.",
+   "start": 46.586,
+   "end": 48.252
+  },
+  {
+   "id": "23",
+   "who": "nar",
+   "text": "You raise your right hand...",
+   "start": 48.402,
+   "end": 50.109
+  },
+  {
+   "id": "24",
+   "who": "nar",
+   "text": "Your reflection raises its left.",
+   "start": 50.409,
+   "end": 52.526
+  },
+  {
+   "id": "25",
+   "who": "nar",
+   "text": "Normal.",
+   "start": 52.726,
+   "end": 53.292
+  },
+  {
+   "id": "26",
+   "who": "nar",
+   "text": "You smile.",
+   "start": 53.642,
+   "end": 54.627
+  },
+  {
+   "id": "27",
+   "who": "nar",
+   "text": "But your reflection... doesn't.",
+   "start": 55.127,
+   "end": 57.527
+  },
+  {
+   "id": "28",
+   "who": "nar",
+   "text": "It slowly lifts its hand.",
+   "start": 57.927,
+   "end": 60.024
+  },
+  {
+   "id": "29",
+   "who": "nar",
+   "text": "And knocks.",
+   "start": 60.324,
+   "end": 61.269
+  },
+  {
+   "id": "30",
+   "who": "nar",
+   "text": "From the inside.",
+   "start": 61.569,
+   "end": 62.897
+  },
+  {
+   "id": "31",
+   "who": "refl",
+   "text": "You're not supposed to be out there.",
+   "start": 63.297,
+   "end": 65.142
+  }
+ ]
+}

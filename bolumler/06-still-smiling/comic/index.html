@@ -1,0 +1,188 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>What If You Met Yourself — Part 6</title><style>
+@font-face { font-family: "Bangers"; src: url("../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin.woff2") format("woff2"); }
+@font-face { font-family: "Bangers"; src: url("../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+html, body { margin: 0; background: #000; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0d1430; font-family: "Bangers", sans-serif; }
+.panel { position: absolute; inset: 0; overflow: hidden; }
+.cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+.cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.txt { position: absolute; width: 800px; z-index: 10; }
+.nar-in { position: relative; display: inline-block; background: #ffd84a; color: #16121c; border: 6px solid #16121c; box-shadow: 10px 10px 0 #16121c;
+          padding: 18px 30px 14px; line-height: 1.06; letter-spacing: 2px; transform-origin: 0% 0%; }
+.bl-in, .th-in, .zap-in { position: relative; display: inline-block; background: #ffffff; color: #16121c; border: 7px solid #16121c; border-radius: 60px;
+          padding: 30px 40px 22px; line-height: 1.06; letter-spacing: 2px; text-align: center; transform-origin: var(--tx) 120%; }
+.bl-in::before { content: ""; position: absolute; left: calc(var(--tx) - 30px); bottom: -62px; border-left: 30px solid transparent; border-right: 30px solid transparent; border-top: 62px solid #16121c; }
+.bl-in::after { content: ""; position: absolute; left: calc(var(--tx) - 20px); bottom: -46px; border-left: 20px solid transparent; border-right: 20px solid transparent; border-top: 48px solid #ffffff; }
+.tw { background: #f3e9ff; border-color: #16121c; color: #3a0d5c; }
+.bl-in.tw::after { border-top-color: #f3e9ff; }
+.th-in { border-style: dashed; border-radius: 90px; font-style: italic; }
+.th-in::before { content: ""; position: absolute; left: calc(var(--tx) - 22px); bottom: -52px; width: 44px; height: 34px; border-radius: 50%; background: #f3e9ff; border: 6px solid #16121c; }
+.th-in::after { content: ""; position: absolute; left: calc(var(--tx) - 4px); bottom: -88px; width: 24px; height: 20px; border-radius: 50%; background: #f3e9ff; border: 5px solid #16121c; }
+.zap-in { background: #dff4ff; border-radius: 10px; box-shadow: 10px 10px 0 #16121c; color: #0b3a66; transform: rotate(-2deg); clip-path: polygon(0 6%, 6% 0, 50% 4%, 94% 0, 100% 8%, 97% 50%, 100% 92%, 92% 100%, 50% 96%, 8% 100%, 0 94%, 3% 50%); }
+#flash, #black, #black2 { position: absolute; inset: 0; z-index: 20; opacity: 0; pointer-events: none; }
+#flash { background: #fff; } #siren { position:absolute; inset:0; z-index:9; opacity:0; mix-blend-mode:screen; background:#e83b2e; } #black, #black2 { background: #000; }
+</style></head>
+<body><div id="stage">
+<div id="p0" class="panel" style="visibility:hidden"><div id="p0-cam" class="cam"><svg data-art="twoEach"></svg></div></div>
+<div id="p1" class="panel" style="visibility:hidden"><div id="p1-cam" class="cam"><svg data-art="hundred"></svg></div></div>
+<div id="p2" class="panel" style="visibility:hidden"><div id="p2-cam" class="cam"><svg data-art="thousand"></svg></div></div>
+<div id="p3" class="panel" style="visibility:hidden"><div id="p3-cam" class="cam"><svg data-art="screaming"></svg></div></div>
+<div id="p4" class="panel" style="visibility:hidden"><div id="p4-cam" class="cam"><svg data-art="twinRealize"></svg></div></div>
+<div id="p5" class="panel" style="visibility:hidden"><div id="p5-cam" class="cam"><svg data-art="twinNo"></svg></div></div>
+<div id="p6" class="panel" style="visibility:hidden"><div id="p6-cam" class="cam"><svg data-art="cracking"></svg></div></div>
+<div id="p7" class="panel" style="visibility:hidden"><div id="p7-cam" class="cam"><svg data-art="tomorrowHope"></svg></div></div>
+<div id="p8" class="panel" style="visibility:hidden"><div id="p8-cam" class="cam"><svg data-art="grabArm"></svg></div></div>
+<div id="p9" class="panel" style="visibility:hidden"><div id="p9-cam" class="cam"><svg data-art="pullIn"></svg></div></div>
+<div id="p10" class="panel" style="visibility:hidden"><div id="p10-cam" class="cam"><svg data-art="crash"></svg></div></div>
+<div id="p11" class="panel" style="visibility:hidden"><div id="p11-cam" class="cam"><svg data-art="darkness"></svg></div></div>
+<div id="p12" class="panel" style="visibility:hidden"><div id="p12-cam" class="cam"><svg data-art="wakeBed"></svg></div></div>
+<div id="p13" class="panel" style="visibility:hidden"><div id="p13-cam" class="cam"><svg data-art="momSmile"></svg></div></div>
+<div id="p14" class="panel" style="visibility:hidden"><div id="p14-cam" class="cam"><svg data-art="family"></svg></div></div>
+<div id="p15" class="panel" style="visibility:hidden"><div id="p15-cam" class="cam"><svg data-art="meRelief"></svg></div></div>
+<div id="p16" class="panel" style="visibility:hidden"><div id="p16-cam" class="cam"><svg data-art="bathroomIn"></svg></div></div>
+<div id="p17" class="panel" style="visibility:hidden"><div id="p17-cam" class="cam"><svg data-art="raiseHand"></svg></div></div>
+<div id="p18" class="panel" style="visibility:hidden"><div id="p18-cam" class="cam"><svg data-art="smileBoth"></svg></div></div>
+<div id="p19" class="panel" style="visibility:hidden"><div id="p19-cam" class="cam"><svg data-art="reflNoSmile"></svg></div></div>
+<div id="p20" class="panel" style="visibility:hidden"><div id="p20-cam" class="cam"><svg data-art="reflLifts"></svg></div></div>
+<div id="p21" class="panel" style="visibility:hidden"><div id="p21-cam" class="cam"><svg data-art="knock"></svg></div></div>
+<div id="p22" class="panel" style="visibility:hidden"><div id="p22-cam" class="cam"><svg data-art="reflSpeak"></svg></div></div>
+<div id="p23" class="panel" style="visibility:hidden"><div id="p23-cam" class="cam"><svg data-art="reflGrin"></svg></div></div>
+<div id="p24" class="panel" style="visibility:hidden"><div id="p24-cam" class="cam"><svg data-art="theEnd"></svg></div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t01" class="nar-in" style="font-size:48px;opacity:0">FOR ONE SECOND... THERE ARE TWO OF YOU IN EVERY MIRROR.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t02" class="nar-in" style="font-size:60px;opacity:0">THEN A HUNDRED.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t03" class="nar-in" style="font-size:60px;opacity:0">THEN A THOUSAND.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t04" class="nar-in" style="font-size:54px;opacity:0">AND EVERY REFLECTION... IS SCREAMING.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t05" class="nar-in" style="font-size:60px;opacity:0">HE REALIZES IT TOO LATE.</div></div>
+<div class="txt" style="left:140px;top:300px"><div id="t06" class="bl-in tw" style="--tx:240px;font-size:64px;opacity:0">NO... NO!</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t07" class="nar-in" style="font-size:60px;opacity:0">THE GLASS BEGINS TO CRACK.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t08" class="nar-in" style="font-size:48px;opacity:0">BEHIND IT, YOU SEE HIM. THE REAL YOU FROM TOMORROW.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t09" class="nar-in" style="font-size:54px;opacity:0">PRESSING HIS HANDS AGAINST THE MIRROR.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t10" class="nar-in" style="font-size:60px;opacity:0">YOU GRAB YOUR TWIN'S ARM.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t11" class="nar-in" style="font-size:60px;opacity:0">AND PULL HIM INTO THE GLASS.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t12" class="nar-in" style="font-size:60px;opacity:0">CRASH.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t13" class="nar-in" style="font-size:60px;opacity:0">DARKNESS.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t14" class="nar-in" style="font-size:60px;opacity:0">YOU WAKE UP IN YOUR BED.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t15" class="nar-in" style="font-size:54px;opacity:0">SAME ROOM. SAME SHEETS. SAME MORNING LIGHT.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t16" class="nar-in" style="font-size:60px;opacity:0">YOU WALK INTO THE KITCHEN.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t17" class="nar-in" style="font-size:60px;opacity:0">YOUR MOTHER SMILES.</div></div>
+<div class="txt" style="left:140px;top:300px"><div id="t18" class="bl-in" style="--tx:520px;font-size:64px;opacity:0">GOOD MORNING, SWEETHEART.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t19" class="nar-in" style="font-size:60px;opacity:0">SHE KNOWS YOU.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t20" class="nar-in" style="font-size:60px;opacity:0">THEY ALL KNOW YOU.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t21" class="nar-in" style="font-size:60px;opacity:0">IT'S OVER.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t22" class="nar-in" style="font-size:60px;opacity:0">YOU GO TO THE BATHROOM.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t23" class="nar-in" style="font-size:60px;opacity:0">YOU RAISE YOUR RIGHT HAND...</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t24" class="nar-in" style="font-size:54px;opacity:0">YOUR REFLECTION RAISES ITS LEFT.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t25" class="nar-in" style="font-size:60px;opacity:0">NORMAL.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t26" class="nar-in" style="font-size:60px;opacity:0">YOU SMILE.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t27" class="nar-in" style="font-size:54px;opacity:0">BUT YOUR REFLECTION... DOESN'T.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t28" class="nar-in" style="font-size:60px;opacity:0">IT SLOWLY LIFTS ITS HAND.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t29" class="nar-in" style="font-size:60px;opacity:0">AND KNOCKS.</div></div>
+<div class="txt" style="left:128px;top:230px"><div id="t30" class="nar-in" style="font-size:60px;opacity:0">FROM THE INSIDE.</div></div>
+<div class="txt" style="left:120px;top:300px"><div id="t31" class="th-in tw" style="--tx:560px;font-size:56px;opacity:0">YOU'RE NOT SUPPOSED TO BE OUT THERE.</div></div>
+<div id="siren"></div><div id="flash"></div><div id="black"></div><div id="black2"></div>
+</div>
+<script src="../../01-what-if-you-met-yourself/comic/assets/gsap.min.js"></script>
+<script src="../../01-what-if-you-met-yourself/comic/assets/comic.js"></script>
+<script src="comic_ep6.js"></script>
+<script>
+Comic.drawAll(document);
+const tl = gsap.timeline({paused: true});
+tl.set("#p0", {visibility: "visible"}, 0.000); tl.set("#p0", {visibility: "hidden"}, 5.452);
+tl.fromTo("#p0-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 5.452, ease: "sine.inOut"}, 0.000);
+tl.set("#p1", {visibility: "visible"}, 5.452); tl.set("#p1", {visibility: "hidden"}, 7.533);
+tl.fromTo("#p1-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 2.081, ease: "sine.inOut"}, 5.452);
+tl.set("#p2", {visibility: "visible"}, 7.533); tl.set("#p2", {visibility: "hidden"}, 8.799);
+tl.fromTo("#p2-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 1.266, ease: "sine.inOut"}, 7.533);
+tl.set("#p3", {visibility: "visible"}, 8.799); tl.set("#p3", {visibility: "hidden"}, 12.375);
+tl.fromTo("#p3-cam", {scale: 1.1, x: 0, y: 0}, {scale: 1.0, x: 0, y: 0, duration: 3.576, ease: "sine.inOut"}, 8.799);
+tl.set("#p4", {visibility: "visible"}, 12.375); tl.set("#p4", {visibility: "hidden"}, 14.160);
+tl.fromTo("#p4-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 1.785, ease: "sine.inOut"}, 12.375);
+tl.set("#p5", {visibility: "visible"}, 14.160); tl.set("#p5", {visibility: "hidden"}, 16.538);
+tl.fromTo("#p5-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.14, x: 0, y: 0, duration: 2.378, ease: "sine.inOut"}, 14.160);
+tl.set("#p6", {visibility: "visible"}, 16.538); tl.set("#p6", {visibility: "hidden"}, 18.631);
+tl.fromTo("#p6-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 2.093, ease: "sine.inOut"}, 16.538);
+tl.set("#p7", {visibility: "visible"}, 18.631); tl.set("#p7", {visibility: "hidden"}, 24.187);
+tl.fromTo("#p7-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 5.556, ease: "sine.inOut"}, 18.631);
+tl.set("#p8", {visibility: "visible"}, 24.187); tl.set("#p8", {visibility: "hidden"}, 25.732);
+tl.fromTo("#p8-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 1.545, ease: "sine.inOut"}, 24.187);
+tl.set("#p9", {visibility: "visible"}, 25.732); tl.set("#p9", {visibility: "hidden"}, 27.430);
+tl.fromTo("#p9-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.12, x: 40, y: 0, duration: 1.698, ease: "sine.inOut"}, 25.732);
+tl.set("#p10", {visibility: "visible"}, 27.430); tl.set("#p10", {visibility: "hidden"}, 28.551);
+tl.fromTo("#p10-cam", {scale: 1.1, x: 0, y: 0}, {scale: 1.0, x: 0, y: 0, duration: 1.121, ease: "sine.inOut"}, 27.430);
+tl.set("#p11", {visibility: "visible"}, 28.551); tl.set("#p11", {visibility: "hidden"}, 30.394);
+tl.fromTo("#p11-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.0, x: 0, y: 0, duration: 1.843, ease: "sine.inOut"}, 28.551);
+tl.set("#p12", {visibility: "visible"}, 30.394); tl.set("#p12", {visibility: "hidden"}, 36.563);
+tl.fromTo("#p12-cam", {scale: 1.0, x: 0, y: 20}, {scale: 1.08, x: 0, y: -20, duration: 6.169, ease: "sine.inOut"}, 30.394);
+tl.set("#p13", {visibility: "visible"}, 36.563); tl.set("#p13", {visibility: "hidden"}, 41.557);
+tl.fromTo("#p13-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 4.994, ease: "sine.inOut"}, 36.563);
+tl.set("#p14", {visibility: "visible"}, 41.557); tl.set("#p14", {visibility: "hidden"}, 44.502);
+tl.fromTo("#p14-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 2.945, ease: "sine.inOut"}, 41.557);
+tl.set("#p15", {visibility: "visible"}, 44.502); tl.set("#p15", {visibility: "hidden"}, 46.486);
+tl.fromTo("#p15-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.06, x: 0, y: 0, duration: 1.984, ease: "sine.inOut"}, 44.502);
+tl.set("#p16", {visibility: "visible"}, 46.486); tl.set("#p16", {visibility: "hidden"}, 49.002);
+tl.fromTo("#p16-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.04, x: 0, y: 0, duration: 2.516, ease: "sine.inOut"}, 46.486);
+tl.set("#p17", {visibility: "visible"}, 49.002); tl.set("#p17", {visibility: "hidden"}, 53.542);
+tl.fromTo("#p17-cam", {scale: 1.04, x: 0, y: 0}, {scale: 1.08, x: 0, y: 0, duration: 4.540, ease: "sine.inOut"}, 49.002);
+tl.set("#p18", {visibility: "visible"}, 53.542); tl.set("#p18", {visibility: "hidden"}, 55.027);
+tl.fromTo("#p18-cam", {scale: 1.08, x: 0, y: 0}, {scale: 1.12, x: 0, y: 0, duration: 1.485, ease: "sine.inOut"}, 53.542);
+tl.set("#p19", {visibility: "visible"}, 55.027); tl.set("#p19", {visibility: "hidden"}, 57.827);
+tl.fromTo("#p19-cam", {scale: 1.12, x: -80, y: 0}, {scale: 1.25, x: -160, y: 0, duration: 2.800, ease: "sine.inOut"}, 55.027);
+tl.set("#p20", {visibility: "visible"}, 57.827); tl.set("#p20", {visibility: "hidden"}, 60.224);
+tl.fromTo("#p20-cam", {scale: 1.1, x: -60, y: 0}, {scale: 1.2, x: -140, y: 0, duration: 2.397, ease: "sine.inOut"}, 57.827);
+tl.set("#p21", {visibility: "visible"}, 60.224); tl.set("#p21", {visibility: "hidden"}, 63.147);
+tl.fromTo("#p21-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.1, x: 0, y: 0, duration: 2.923, ease: "sine.inOut"}, 60.224);
+tl.set("#p22", {visibility: "visible"}, 63.147); tl.set("#p22", {visibility: "hidden"}, 65.242);
+tl.fromTo("#p22-cam", {scale: 1.0, x: 0, y: 0}, {scale: 1.12, x: 0, y: 0, duration: 2.095, ease: "sine.inOut"}, 63.147);
+tl.set("#p23", {visibility: "visible"}, 65.242); tl.set("#p23", {visibility: "hidden"}, 66.042);
+tl.fromTo("#p23-cam", {scale: 1.12, x: 0, y: 0}, {scale: 1.2, x: 0, y: 0, duration: 0.800, ease: "sine.inOut"}, 65.242);
+tl.set("#p24", {visibility: "visible"}, 66.042); tl.set("#p24", {visibility: "hidden"}, 68.740);
+tl.fromTo("#p24-cam", {scale: 1.06, x: 0, y: 0}, {scale: 1.0, x: 0, y: 0, duration: 2.698, ease: "sine.inOut"}, 66.042);
+tl.fromTo("#t01", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 0.700); tl.to("#t01", {opacity: 0, duration: 0.12}, 5.502);
+tl.fromTo("#t02", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 5.552); tl.to("#t02", {opacity: 0, duration: 0.12}, 7.533);
+tl.fromTo("#t03", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 7.583); tl.to("#t03", {opacity: 0, duration: 0.12}, 8.849);
+tl.fromTo("#t04", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 8.899); tl.to("#t04", {opacity: 0, duration: 0.12}, 12.425);
+tl.fromTo("#t05", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 12.475); tl.to("#t05", {opacity: 0, duration: 0.12}, 14.210);
+tl.fromTo("#t06", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 14.260); tl.to("#t06", {opacity: 0, duration: 0.12}, 16.588);
+tl.to('.lip[data-who="twin"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 15, yoyo: true}, 14.260); tl.set('.lip[data-who="twin"]', {opacity: 0}, 16.338);
+tl.fromTo("#t07", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 16.638); tl.to("#t07", {opacity: 0, duration: 0.12}, 18.681);
+tl.fromTo("#t08", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 18.731); tl.to("#t08", {opacity: 0, duration: 0.12}, 22.396);
+tl.fromTo("#t09", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 22.446); tl.to("#t09", {opacity: 0, duration: 0.12}, 24.237);
+tl.fromTo("#t10", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 24.287); tl.to("#t10", {opacity: 0, duration: 0.12}, 25.782);
+tl.fromTo("#t11", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 25.832); tl.to("#t11", {opacity: 0, duration: 0.12}, 27.430);
+tl.fromTo("#t12", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 27.480); tl.to("#t12", {opacity: 0, duration: 0.12}, 28.351);
+tl.fromTo("#t13", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 28.401); tl.to("#t13", {opacity: 0, duration: 0.12}, 29.844);
+tl.fromTo("#t14", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 30.794); tl.to("#t14", {opacity: 0, duration: 0.12}, 32.648);
+tl.fromTo("#t15", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 32.698); tl.to("#t15", {opacity: 0, duration: 0.12}, 36.613);
+tl.fromTo("#t16", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 36.663); tl.to("#t16", {opacity: 0, duration: 0.12}, 38.298);
+tl.fromTo("#t17", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 38.348); tl.to("#t17", {opacity: 0, duration: 0.12}, 39.733);
+tl.fromTo("#t18", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 39.783); tl.to("#t18", {opacity: 0, duration: 0.12}, 41.607);
+tl.to('.lip[data-who="mom"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 13, yoyo: true}, 39.783); tl.set('.lip[data-who="mom"]', {opacity: 0}, 41.357);
+tl.fromTo("#t19", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 41.657); tl.to("#t19", {opacity: 0, duration: 0.12}, 42.816);
+tl.fromTo("#t20", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 42.866); tl.to("#t20", {opacity: 0, duration: 0.12}, 44.552);
+tl.fromTo("#t21", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 44.602); tl.to("#t21", {opacity: 0, duration: 0.12}, 46.236);
+tl.fromTo("#t22", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 46.586); tl.to("#t22", {opacity: 0, duration: 0.12}, 48.352);
+tl.fromTo("#t23", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 48.402); tl.to("#t23", {opacity: 0, duration: 0.12}, 50.359);
+tl.fromTo("#t24", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 50.409); tl.to("#t24", {opacity: 0, duration: 0.12}, 52.676);
+tl.fromTo("#t25", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 52.726); tl.to("#t25", {opacity: 0, duration: 0.12}, 53.592);
+tl.fromTo("#t26", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 53.642); tl.to("#t26", {opacity: 0, duration: 0.12}, 54.977);
+tl.fromTo("#t27", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 55.127); tl.to("#t27", {opacity: 0, duration: 0.12}, 57.877);
+tl.fromTo("#t28", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 57.927); tl.to("#t28", {opacity: 0, duration: 0.12}, 60.274);
+tl.fromTo("#t29", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 60.324); tl.to("#t29", {opacity: 0, duration: 0.12}, 61.519);
+tl.fromTo("#t30", {scaleX: 0, opacity: 1}, {scaleX: 1, duration: 0.2, ease: "power3.out"}, 61.569); tl.to("#t30", {opacity: 0, duration: 0.12}, 63.247);
+tl.fromTo("#t31", {scale: 0, opacity: 1}, {scale: 1, duration: 0.24, ease: "back.out(2)"}, 63.297); tl.to("#t31", {opacity: 0, duration: 0.12}, 65.492);
+tl.to('.lip[data-who="refl"]', {opacity: 1, duration: 0.13, ease: "steps(1)", repeat: 15, yoyo: true}, 63.297); tl.set('.lip[data-who="refl"]', {opacity: 0}, 65.142);
+tl.set("#flash", {opacity: 0.85}, 14.260); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 14.270);
+tl.set("#stage", {x: -18}, 14.260); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 14.270);
+tl.set("#stage", {x: -18}, 16.638); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 16.648);
+tl.set("#flash", {opacity: 0.85}, 27.430); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 27.440);
+tl.set("#stage", {x: -18}, 27.430); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 27.440);
+tl.set("#flash", {opacity: 0.85}, 57.577); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 57.587);
+tl.set("#stage", {x: -18}, 60.324); tl.to("#stage", {x: 0, duration: 0.45, ease: "elastic.out(1.2,0.25)"}, 60.334);
+tl.set("#flash", {opacity: 0.85}, 65.242); tl.to("#flash", {opacity: 0, duration: 0.3, ease: "power2.out"}, 65.252);
+tl.fromTo("#black2", {opacity: 0}, {opacity: 1, duration: 1.1}, 67.440);
+tl.set({}, {}, 68.740);
+window.__tl = tl; window.TOTAL = 68.74;
+window.seek = (t) => { tl.seek(t, false); };
+document.fonts.ready.then(() => { window.__ready = true; });
+</script></body></html>
