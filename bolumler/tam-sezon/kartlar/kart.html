@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: "Bangers"; src: url("../../01-what-if-you-met-yourself/comic/assets/fonts/bangers-latin.woff2") format("woff2"); }
+html,body{margin:0;background:transparent}
+#s{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:"Bangers",sans-serif}
+.hole{position:absolute;left:656px;top:0;width:608px;height:1080px;box-shadow:0 0 0 10px #16121c, 0 0 60px 20px rgba(0,0,0,.6)}
+.side{position:absolute;top:0;height:1080px;width:656px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.brand{display:inline-block;background:#16121c;color:#ffd84a;border:5px solid #ffd84a;font-size:42px;letter-spacing:10px;padding:8px 24px 4px}
+.big{color:#ffd84a;font-size:104px;line-height:.95;-webkit-text-stroke:9px #16121c;paint-order:stroke fill;text-shadow:10px 10px 0 #16121c;letter-spacing:3px}
+.big.w{color:#fff}
+.tag{display:inline-block;background:#e83b2e;color:#fff;border:6px solid #16121c;box-shadow:8px 8px 0 #16121c;font-size:60px;letter-spacing:4px;padding:10px 28px 4px;transform:rotate(-3deg)}
+.ttl{display:inline-block;background:#ffd84a;color:#16121c;border:6px solid #16121c;box-shadow:10px 10px 0 #16121c;font-size:58px;letter-spacing:3px;padding:14px 30px 8px;transform:rotate(2deg);max-width:520px;line-height:1.05}
+.card{position:absolute;inset:0;background:#0b0f2a}
+.card .c{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;text-align:center}
+.lines{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%, #151c44 0deg 4deg, transparent 4deg 12deg)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(#ffffff22 3px, transparent 3.5px);background-size:22px 22px}
+</style></head><body><div id="s"></div>
+<script>
+const q=new URLSearchParams(location.search), m=q.get('m'), n=q.get('n'), t=q.get('t')||'';
+const s=document.getElementById('s');
+if(m==='side'){
+ s.innerHTML='<div class="hole"></div>'+
+ '<div class="side" style="left:0;gap:40px"><div class="brand">MICROVERSE</div><div class="big w" style="font-size:96px">WHAT IF YOU</div><div class="big" style="margin-top:-30px">MET YOURSELF?</div></div>'+
+ '<div class="side" style="right:0;gap:46px"><div class="tag">PART '+n+' / 6</div><div class="ttl">'+t+'</div></div>';
+} else if(m==='part'){
+ s.innerHTML='<div class="card"><div class="lines"></div><div class="dots"></div><div class="c"><div class="tag" style="font-size:90px">PART '+n+'</div><div class="big" style="font-size:150px">'+t+'</div></div></div>';
+} else if(m==='intro'){
+ s.innerHTML='<div class="card"><div class="lines"></div><div class="dots"></div><div class="c"><div class="brand" style="font-size:54px">MICROVERSE PRESENTS</div><div class="big w" style="font-size:150px">WHAT IF YOU</div><div class="big" style="font-size:200px;margin-top:-40px">MET YOURSELF?</div><div class="ttl" style="font-size:54px;max-width:none">THE COMPLETE SEASON · ALL 6 PARTS</div></div></div>';
+} else {
+ s.innerHTML='<div class="card"><div class="lines"></div><div class="dots"></div><div class="c" style="justify-content:flex-start;padding-top:120px"><div class="big" style="font-size:150px">THANKS FOR WATCHING!</div><div class="ttl" style="font-size:60px;max-width:none">WHO REALLY WON? TELL US IN THE COMMENTS 👇</div><div class="brand" style="font-size:52px;margin-top:20px">SUBSCRIBE FOR SEASON 2 · MICROVERSE</div></div></div>';
+}
+document.fonts.ready.then(()=>window.__ready=true);
+</script></body></html>
