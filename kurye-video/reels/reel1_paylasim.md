@@ -11,7 +11,7 @@ Ayda 100 bin kazanıyorum… ama cebime ne kalıyor? 😳 Kurye olarak gerçek h
 
 #kurye #motokurye #kuryehayatı #maaş #keşfet
 
-- **Kapak:** TikTok'ta "Kapak seç" ile 0:07 civarı ("57.000 TL" ekranı). Kapak yazısı: **"102 BİN → 57 BİN?"**
+- **Kapak:** "Kapak seç" → "Galeriden yükle" ile `kapak/reel1_kapak.png`. (Yükleme seçeneği çıkmazsa 0:07 karesini seçin.)
 - **Ses:** Videonun kendi sesiyle paylaşın, üstüne müzik eklemeyin (seslendirme duyulmaz olur).
 - **İlk yorum (kendiniz yazıp sabitleyin):** "Masrafları tek tek merak edenler 2. videoya baksın 🧮 Tam video YouTube'da, link profilde!"
 
@@ -31,7 +31,7 @@ Saatte kaç lira ettiğini görünce şaşıracaksınız 😳
 
 #kurye #motokurye #esnafkurye #kuryehayatı #kuryemaaşı #kuryelik #maaş #asgariücret #bağkur #paketservis #keşfet #reels
 
-- **Kapak:** "Kapağı düzenle" ile 0:07 karesi. Profil ızgarasında da düzgün görünür.
+- **Kapak:** "Kapağı düzenle" → "Film rulosundan ekle" ile `kapak/reel1_kapak.png`. Profil ızgarasında 3:4 kırpılınca da yazılar tam görünür.
 - **"Ayrıca Facebook'ta paylaş"** açık kalabilir.
 - **Konum etiketi:** şehrinizi ekleyin; yerel keşfete düşmesine yardım eder.
 
@@ -48,6 +48,7 @@ Esnaf moto kurye olarak gerçek hakedişimi açtım: 102 bin hakediş, masraflar
 #shorts #kurye #motokurye #kuryemaaşı #esnafkurye
 
 - **İlgili video:** Shorts yüklerken "İlgili video" alanında **ana videoyu** seçin. Shorts'un altında tıklanabilir bağlantı olarak çıkar; ana videoya izleyici getirmenin en kolay yolu bu.
+- **Kapak:** Shorts kapağını telefondaki YouTube uygulamasında yüklerken seçebilirsiniz; galeriden görsel yükleme her hesapta çıkmayabilir, o zaman videodan 0:07 karesini seçin.
 - **Kitle:** "Hayır, çocuklar için yapılmadı"
 
 ---
