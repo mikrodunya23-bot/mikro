@@ -1,6 +1,6 @@
 # Reels / Shorts
 
-Hepsi dikey 1080×1920, 30 fps, altyazılı. Instagram Reels, YouTube Shorts ve TikTok'a aynen yüklenebilir.
+Hepsi dikey 1080×1920, 30 fps, altyazılı. Animasyon dikey ekran için baştan çizildi (`video/animasyon_dikey.html`), tam ekran. Ses ana videodan birebir alındı. Instagram Reels, YouTube Shorts ve TikTok'a aynen yüklenebilir.
 Önerilen paylaşım sırası: önce 1 (merak), 2 gün sonra 2 (rakamlar), sonra 3 (komik).
 
 ---
