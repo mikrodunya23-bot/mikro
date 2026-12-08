@@ -1,8 +1,8 @@
 const {chromium}=require('playwright');
-const OUT='/home/user/mikro/kurye-video/reels/hikaye';
+const OUT=process.argv[3]||'/home/user/mikro/kurye-video/reels/hikaye';
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 await p.goto('file:///home/user/mikro/kurye-video/video/animasyon_dikey.html');await p.evaluate(()=>document.fonts.ready);
-await p.addScriptTag({path:__dirname+'/story_slides.js'});
+await p.addScriptTag({path:process.argv[2]||(__dirname+'/story_slides.js')});
 for(let t=0;t<250;t+=2){await p.evaluate(t=>seek(t),t);}await p.waitForTimeout(800);
 for(const k of await p.evaluate(()=>Object.keys(SL))){
  await p.evaluate((k)=>{seek(150);SC.forEach(s=>s.el.style.display='none');
