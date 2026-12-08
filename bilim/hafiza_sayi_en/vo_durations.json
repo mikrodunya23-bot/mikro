@@ -1,0 +1,15 @@
+{
+ "hook": 3.156,
+ "r1_intro": 2.971,
+ "r1_recall": 1.247,
+ "r1_reveal": 3.375,
+ "r2_intro": 2.877,
+ "r2_recall": 0.795,
+ "r2_reveal": 4.358,
+ "r3_intro": 3.591,
+ "r3_recall": 1.398,
+ "r3_reveal": 6.596,
+ "fact": 10.323,
+ "cta": 3.78,
+ "tease": 3.685
+}
