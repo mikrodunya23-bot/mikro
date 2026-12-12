@@ -203,14 +203,16 @@ function pastP(t){ // geçmiş zaman çizelgesindeki konum
 const SEAT={x:690,y:905,s:.62};
 function walkLegs(ph,amp=40){const a=Math.sin(ph)*amp;return [[-40+a,470,0],[40-a,470,0]];}
 
-const CAPS=[[0.35,3.55,'','Kumanda çalışmıyorsa hemen yenisini almayın.'],[3.65,6.95,'','Önce pilleri çıkarıp tekrar takın.'],
- [11.0,13.9,'','Olmadıysa diğer tuşları deneyin.'],
- [21.85,23.3,'ABİ','Sen “misafir yedi” demedin mi?'],[23.4,24.9,'KARDEŞ','Abi, özel hayat diye bir şey var.'],
- [25.75,27.65,'ANNE','Son baklavayı kim yedi?'],[27.7,28.55,'ANNE','Bu evde baklavanın hesabını so—'],
- [31.9,34.6,'KARDEŞ','Abi görüntüyü nasıl kapatıyoruz?']];
+const CAPS=[[0.4,3.15,'','Kumanda çalışmıyorsa hemen yenisini almayın.'],[3.9,6.05,'','Önce pilleri çıkarıp tekrar takın.'],
+ [11.2,13.25,'','Olmadıysa diğer tuşları deneyin.'],
+ [21.65,23.95,'ABİ','Sen “misafir yedi” demedin mi?'],[23.95,25.85,'KARDEŞ','Abi, özel hayat diye bir şey var.'],
+ [25.9,28.25,'ANNE','Son baklavayı kim yedi?'],[28.3,30.1,'ANNE','Bu evde baklavanın he—'],
+ [32.8,34.45,'KARDEŞ','Abi görüntüyü nasıl kapatıyoruz?']];
 const CAPC={'ABİ':'#7CFC8A','KARDEŞ':'#6EC6FF','ANNE':'#E5A8FF'};
 
-window.seek=function(t){
+const MAPP=[[0,0],[25,25],[30.1,28.5],[35.3,35.0],[36,35.7]];
+function MAP(r){for(let i=1;i<MAPP.length;i++){const [r0,s0]=MAPP[i-1],[r1,s1]=MAPP[i];if(r<=r1)return s0+(s1-s0)*(r-r0)/(r1-r0);}return r;}
+window.seek=function(tr){const t=MAP(tr);
  /* kamera: elde çekim */
  $('cam').setAttribute('transform',`translate(${Math.sin(t*1.3)*4+Math.sin(t*3.1)*1.5} ${Math.cos(t*1.1)*4}) rotate(${Math.sin(t*.9)*.35} 540 960)`);
  $('mh').setAttribute('transform',`rotate(${t*6})`);$('hh').setAttribute('transform',`rotate(${100+t*.5})`);
@@ -232,7 +234,7 @@ window.seek=function(t){
   if(t<REW1){ks.x+=Math.sin(t*90)*3;}
  } else if(t<27.8){ // oturuyor, çay
   const sp=sip(k);ks.hf=mix2([60,180],[18,-58],sp);ks.bendF=sp*-10;
-  if(t>=21.9){ks.puff=Math.max(0,.55-(t-21.9)*.6);ks.mouth=talk(t,23.4,24.85);ks.look=[-10,2];ks.brow=t>=23.4&&t<24.9?.6:0;}
+  if(t>=21.9){ks.puff=Math.max(0,.55-(t-21.9)*.6);ks.mouth=talk(tr,23.95,25.8);ks.look=[-10,2];ks.brow=tr>=23.95&&tr<25.8?.6:0;}
   if(t>=25.0){ks.look=[-12,-2];ks.eyes='wide';ks.smile=-.4;ks.brow=-.5;}
   if(t>=26.6){ks.y=SEAT.y+Math.sin(t*40)*1.5;}
  } else { // kumandaya atılış
@@ -241,7 +243,7 @@ window.seek=function(t){
   if(t>=28.45&&t<29.0){ks.hf=[-108,-150+Math.sin(t*30)*4];}
   if(t>=28.6&&t<31.4){ks.eyes=t<30.6?'closed':'open';ks.smile=.8;ks.brow=.3;ks.look=[0,0];ks.hf=mix2([-100,-140],[60,200],eio(lin(t,28.75,29.1)));ks.head={r:Math.sin(t*2)*3};}
   if(t>=30.9){ks.eyes='wide';ks.look=[-14,-4];ks.smile=-.5;ks.brow=-.7;}
-  if(t>=31.5){ks.look=[-14,-10];ks.eyes='wide';ks.mouth=talk(t,31.9,34.55,15);ks.hf=[60+Math.sin(t*9)*10,200];ks.hb=[-113+Math.sin(t*12)*6,-127];ks.y+=Math.sin(t*35)*2;}
+  if(t>=31.5){ks.look=[-14,-10];ks.eyes='wide';ks.mouth=talk(tr,32.8,34.38,15);ks.hf=[60+Math.sin(t*9)*10,200];ks.hb=[-113+Math.sin(t*12)*6,-127];ks.y+=Math.sin(t*35)*2;}
  }
  // katman: öne atılınca en üste
  const kp=t>=27.8?$('fgK'):$('kardesPH');if($('kardes').parentNode!==kp)kp.appendChild($('kardes'));
@@ -266,7 +268,7 @@ window.seek=function(t){
   const wq=lin(t,24.6,25.5);const walking=t<25.5;
   as={x:mix(1180,530,eio(wq)),y:830,s:.72,legs:walking?walkLegs(t*11,36):[[-40,470],[40,470]],look:[8,6],eyes:blink(t,.4),mouth:0,smile:-.2,brow:-.4,hb:[-70,200],hf:[70,200]};
   if(walking)as.y-=Math.abs(Math.sin(t*11))*8;
-  if(t>=25.5){as.look=[14,10];as.hf=mix2([70,200],[150,150],lin(t,25.6,25.9));as.mouth=talk(t,25.75,30.2,14);as.brow=-.8;}
+  if(t>=25.5){as.look=[14,10];as.hf=mix2([70,200],[150,150],lin(t,25.6,25.9));as.mouth=talk(tr,25.9,31.46,14);as.brow=-.8;}
   if(t>=27.7){as.look=[16,4];as.hf=[130+Math.sin(t*9)*25,60+Math.cos(t*7)*20];as.hb=[-110+Math.sin(t*8)*20,40];}
   if(t>=28.6){as.look=[18,8];}
   if(t>=30.3){ // duvara dön, terliği al
@@ -305,7 +307,7 @@ window.seek=function(t){
   else if(t>=1.8&&t<5.2)ad.hb=toL(remC[0]-10,remC[1]-120+batDY*.4);
   else if(t>=5.2&&t<5.9)ad.hb=toL(remC[0],remC[1]+60+coverDY*.6);
  }
- ad.mouth=talk(t,0.35,3.5)+talk(t,3.65,6.9)+talk(t,11.0,13.85);
+ ad.mouth=talk(tr,0.4,3.08)+talk(tr,3.9,5.95)+talk(tr,11.2,13.13);
  // tuş basma
  const press=(at,btn)=>{const q=lin(t,at-.35,at-.05),r=1-lin(t,at+.25,at+.55);const b=BTN[btn];const target=toL(remC[0]+b[0],remC[1]+b[1]);return {w:Math.min(q,r),target,on:t>=at&&t<at+.25};};
  let glowBtn=null;
@@ -316,7 +318,7 @@ window.seek=function(t){
  if(t>=7.0&&t<14.0&&!(t>=8.7&&t<10.1))ad.look=[6,-4];
  if(t>=14.0&&t<15.0)ad.look=[8,-6];
  if(t>=15.0&&t<21.6){ad.look=[16,-10];ad.brow=.5;ad.head={r:6,dx:6};ad.smile=0;}
- if(t>=21.6&&t<25.0){ad.look=[18,-8];ad.head={r:10,dx:10};ad.brow=-.3;ad.mouth=talk(t,21.85,23.25);}
+ if(t>=21.6&&t<25.0){ad.look=[18,-8];ad.head={r:10,dx:10};ad.brow=-.3;ad.mouth=talk(tr,21.65,23.93);}
  if(t>=25.0&&t<27.8){ad.look=[10,-14];ad.head={r:4,dx:4};ad.smile=.6;}
  if(t>=27.8){holder='kardes';ad.look=[18,-2];ad.eyes='wide';ad.smile=-.2;ad.head={r:10,dx:8};ad.hb=REST_B;}
  if(t>=33.0){ad.look=[16,-12];ad.eyes='wide';}
@@ -344,7 +346,7 @@ window.seek=function(t){
  if(t>=REW0&&t<REW1)o='◀◀ GERİ SAR';else if(t>=PLAY0-.1&&t<PLAY0+1.6)o='▶ OYNAT';else if(t>=28.5)o='🔇 SESSİZ';
  osd.style.display=o?'block':'none';osd.textContent=o;
  if(o==='🔇 SESSİZ'){osd.style.opacity=(t-28.5)<1.5?(Math.floor((t-28.5)*4)%2?1:.35):1;}else osd.style.opacity=1;
- const cap=$('cap');const c=NOCAP?null:CAPS.find(x=>t>=x[0]&&t<x[1]);
+ const cap=$('cap');const c=NOCAP?null:CAPS.find(x=>tr>=x[0]&&tr<x[1]);
  if(c){cap.style.display='block';cap.innerHTML=(c[2]?`<b style="color:${CAPC[c[2]]}">${c[2]}:</b> `:'')+c[3];}else cap.style.display='none';
 };
 function steam(x,y,k){return [0,1,2].map(i=>{const ph=(k*.9+i*.33)%1;return `<path d="M${x-10+i*10} ${y-ph*60} q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="rgba(255,255,255,${.75*(1-ph)})" stroke-width="5" stroke-linecap="round"/>`;}).join('');}
